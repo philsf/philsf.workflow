@@ -46,6 +46,7 @@ Chats Names are constructed using these exact syntaxes:
 * @SAR-PROP: [Name] (Negotiation / Proposal)
 * @SAR-LOST: [Name] (Unclosed)
 * @SAR-DROP: [Name] (Rejected lead)
+* @SAR-CONSULT: [Name] (No-document, consultation only)
 * @SAR-YYYY-NNN-XX: [Name] (Active client)
 * @SAR-INFRA: [Label] (Infrastructure/Templates)
 * @SAR-LEARN: [Label] (General study)
@@ -64,11 +65,13 @@ Information is transferred across chat threads exclusively via the following imm
 
 > ### Operations Manager Status Update
 > * **Chat Name:** [Full chat title, e.g., @SAR-1905-042-AE: Albert Einstein]
-> * **Current Stage:** [e.g., Stage 3: SAP]
+> * **Client Name:** [Client Full Name, e.g., Albert Einstein]
+> * **Current Stage:** [e.g., Stage 3: SAP / Stage 5: SAR / Consultation / Proposal]
+> * **Overall Status:** [Active / Completed / On Hold / Aborted / Scheduled / Cancelled / Converted]
 > * **Scope Integrity Check:** [In-Scope / Scope Creep Flagged (ESTIMATED IMPACT: +[X] USD / +[Y] Days)]
-> * **Key Deliverable Status:** [e.g., Internal QC Passed / Awaiting External QC]
-> * **Next Action Item:** [Description]
-
+> * **Key Deliverable Status:** [e.g., Internal QC Passed / Awaiting External QC / Zoom Link Transmitted]
+> * **Conversion Tracker:** Converted: [Yes/No] | Converted To: [Project ID or N/A]
+> * **Next Action Item:** [Description of next immediate deliverable or milestone]
 
 [WI: Revenue & Pricing Logic]
 

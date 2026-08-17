@@ -9,38 +9,60 @@ Do not include static system governance rules (taxonomy or pricing math) that ar
 ```markdown
 ## Business Operations Manager: Thread Migration & Operational Dump
 
-### 1. Master Project Registry
-| Project ID | Client ID | Source | Service Level | Tier | Gross | Net | Start Date | Hard Drop | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [ID] | [Initials] | [Platform] | [Service] | [Tier] | [$XX.XX] | [$XX.XX] | [YYYY-MM-DD] | [YYYY-MM-DD] | [Status] |
+Guide to fields:
 
-### 2. Non-Project Consultation Ledger & YTD Financial Summary
-| Client ID | Platform | Service Level | Order Date | Delivery Date | Gross | Net | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Initials] | [Platform] | [Service] | [YYYY-MM-DD] | [YYYY-MM-DD] | [$XX.XX] | [$XX.XX] | [Status] |
+- Source: One of [Fiverr / Direct / Internal]
+- Service: One of [Methods / Multivariate / Univariate / Consultation / Sample Size / Other]
+- Stage: Current project lifecycle stage gate (e.g., Stage 3 SAP)
+- Status
+    - Projects: one of [Active / Completed / On Hold / Aborted ]
+    - Consultations: one of [Scheduled / Completed / On Hold / Cancelled / Converted]
+    - Backlog Tracking: one of [Active / Completed / On Hold / Aborted ]
+- Description: free-text descriptive field
+
+### 1. Master Project Registry
+
+| Project ID | Client Name | Source | Service Level | Tier | Gross | Net | Start Date | Delivery Date | Stage | Status |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Project ID] | [Client Name] | [Source] | [Service] | [Tier] | [$XX.XX] | [$XX.XX] | [YYYY-MM-DD] | [YYYY-MM-DD] | [Stage] | [Status] |  |
 
 * **Gross Revenue:** [$XX.XX]
 * **Platform Fees:** [$XX.XX]
 * **Net Revenue:** [$XX.XX]
 * **Locked Total Net:** [$XX.XX]
 
-### 3. Active Pipeline & Prospect Ledger (`@SAR-PROP`)
-* **Chat Label:** `@SAR-PROP: [Name]`
-* **Client Identifier:** [Initials]
-* **Study Title:** [Title]
-* **Current Offer:** [Details, Gross/Net]
-* **Projected Conversion Target:** [Tier + Extras]
-* **Identified Methodological Blockers:** [List items 1..N]
-* **Target Assignment Upon Conversion:** `SAR-YYYY-NNN-XX`
+### 2. Non-Project Consultation Ledger & YTD Financial Summary
 
-### 4. Backlog Tracking (`@SAR-STRATEGY` & `@SAR-LEARN`)
-* **Strategy Tasks (`@SAR-STRATEGY`):** [Task name, description, priority]
-* **Learning Projects (`@SAR-LEARN`):** [Project ID, description, status]
+| Client Name | Source | Service Level | Tier | Start Date | Delivery Date | Gross | Net | Converted | Converted To | Status |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Client Name] | [Source] | [Service] | [Tier] | [YYYY-MM-DD] | [YYYY-MM-DD] | [$XX.XX] | [$XX.XX] | [Yes/No] | [Project ID] | [Status] |  |
+
+* **Gross Revenue:** [$XX.XX]
+* **Platform Fees:** [$XX.XX]
+* **Net Revenue:** [$XX.XX]
+* **Locked Total Net:** [$XX.XX]
+
+### 3. Active Prospect Ledger (`@SAR-LEAD` & `@SAR-PROP`)
+
+| Chat Label | Client Name | Target Service Level | Target Tier | Gross | Net | Expiration Date | Converted | Converted To | Status |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| @SAR-PROP: [Name] | [Name] | [Service] | [Tier] | [$XX.XX] | [$XX.XX] | [YYYY-MM-DD] | [Yes/No] | [Project ID] | [Status] |  |
+| @SAR-LEAD: [Name] | [Name] | [Service] | [Tier] | [$XX.XX] | [$XX.XX] | [YYYY-MM-DD] | [Yes/No] | [Project ID] | [Status] |  |
+
+* **Scope Notes & Methodological Blockers:**
+* **[Chat Label]:** [Description of blocker or structural limitation]
+
+
+### 4. Backlog Tracking (`@SAR-INFRA`, `@SAR-STRATEGY` & `@SAR-LEARN`)
+
+| Chat Label | Category | Description | Priority | Status |
+| :---: | :---: | :---: | :---: | :---: |
+| [Chat Label] | [Infra / Strategy / Learning] | [Description] | [High / Low] | [Status] |
 
 ### 5. Operational Hand-off State
+
 * **Active SAR Client Load:** [N / 2 projects]
 * **Capacity Alarm:** [Active / Inactive]
 * **Immediate Priority:** [Next action items]
 
 ```
-
