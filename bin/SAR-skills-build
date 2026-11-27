@@ -1,0 +1,217 @@
+#!/usr/bin/env bash
+
+# ************************************************************
+# Script:   SAR-skills-build
+# Purpose:  Stage cross-platform AI Skills and reference files
+#           into ai/dist/ for registry/cloud synchronization.
+#
+# Note:     N/A
+#
+# Version:  0.xx.x
+# Author:   Felipe Figueiredo
+# Created:  2026-11-27
+#
+# ************************************************************
+# QC Date:  YYYY-MM-DD
+# ************************************************************
+
+set -euo pipefail
+
+SCRIPT_NAME="$(basename "$0")"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+SKILLS_SRC="${REPO_ROOT}/ai/skills"
+USR_SAR="${REPO_ROOT}/usr/SAR"
+SCRIPTS_DIR="${USR_SAR}/scripts"
+DIST_DIR="${REPO_ROOT}/ai/dist"
+
+SKILLS=(
+  "sar-core"
+  "sar-catalog"
+  "sar-acq-fiverr"
+  "sar-pm"
+  "sar-stage"
+  "sar-analyst"
+  "sar-qc-prompt"
+  "sar-qc"
+  "sar-ops"
+)
+
+usage() {
+  cat <<EOF
+Usage: ${SCRIPT_NAME} [-h] [-r REPO_ROOT]
+
+Stage all 9 Agent Skills from ai/skills/ into ai/dist/, stamping reference
+attachments with -YYYY-MM-DD suffixes and generating the stock R script list.
+
+Options:
+  -r REPO_ROOT   Path to philsf.workflow root (default: auto-detected)
+  -h             Show this help message and exit
+
+Example:
+  ${SCRIPT_NAME}
+EOF
+}
+
+while getopts ":r:h" opt; do
+  case "${opt}" in
+    r)
+      REPO_ROOT="$(cd "${OPTARG}" && pwd)"
+      SKILLS_SRC="${REPO_ROOT}/ai/skills"
+      USR_SAR="${REPO_ROOT}/usr/SAR"
+      SCRIPTS_DIR="${USR_SAR}/scripts"
+      DIST_DIR="${REPO_ROOT}/ai/dist"
+      ;;
+    h)
+      usage
+      exit 0
+      ;;
+    :)
+      echo "Error: Option -${OPTARG} requires an argument." >&2
+      usage >&2
+      exit 1
+      ;;
+    \?)
+      echo "Error: Invalid option -${OPTARG}." >&2
+      usage >&2
+      exit 1
+      ;;
+  esac
+done
+
+# Extract YYYY-MM-DD from file metadata header (# Last update: / # QC Date:),
+# falling back to last git commit date for the file, then today's date.
+get_file_date() {
+  local file="$1"
+  local stamp=""
+
+  stamp="$(grep -Eim1 '^# *(Last update|QC Date|Revision date):' "${file}" \
+    | grep -Eo '[0-9]{4}-[0-9]{2}-[0-9]{2}' || true)"
+
+  if [[ -z "${stamp}" ]] && git -C "${REPO_ROOT}" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    stamp="$(git -C "${REPO_ROOT}" log -1 --format=%cs -- "${file}" 2>/dev/null || true)"
+  fi
+
+  if [[ -z "${stamp}" ]]; then
+    stamp="$(date +%F)"
+  fi
+
+  printf '%s' "${stamp}"
+}
+
+# Copy a markdown attachment to destination dir with -YYYY-MM-DD suffix.
+stage_dated_md() {
+  local src="$1"
+  local dest_dir="$2"
+  local base name stamp
+
+  if [[ ! -f "${src}" ]]; then
+    echo "Warning: Missing expected attachment: ${src}" >&2
+    return 1
+  fi
+
+  base="$(basename "${src}")"
+  # Strip any existing -YYYY-MM-DD suffix before re-stamping
+  name="$(printf '%s' "${base}" | sed -E 's/(-[0-9]{4}-[0-9]{2}-[0-9]{2})?\.md$//')"
+  stamp="$(get_file_date "${src}")"
+
+  cp "${src}" "${dest_dir}/${name}-${stamp}.md"
+}
+
+# Generate list-of-stock-scripts-YYYY-MM-DD.md from usr/SAR/scripts/*.R
+generate_stock_script_list() {
+  local dest_dir="$1"
+  local latest_stamp=""
+  local file stamp fname desc out_file
+
+  if [[ ! -d "${SCRIPTS_DIR}" ]]; then
+    echo "Warning: Scripts directory not found: ${SCRIPTS_DIR}" >&2
+    return 1
+  fi
+
+  shopt -s nullglob
+  local r_files=("${SCRIPTS_DIR}"/*.R)
+  shopt -u nullglob
+
+  if [[ ${#r_files[@]} -eq 0 ]]; then
+    echo "Warning: No .R files found in ${SCRIPTS_DIR}" >&2
+    return 1
+  fi
+
+  for file in "${r_files[@]}"; do
+    stamp="$(get_file_date "${file}")"
+    if [[ -z "${latest_stamp}" || "${stamp}" > "${latest_stamp}" ]]; then
+      latest_stamp="${stamp}"
+    fi
+  done
+
+  out_file="${dest_dir}/list-of-stock-scripts-${latest_stamp}.md"
+
+  {
+    printf '# List of Stock R Scripts\n'
+    printf '# Last update: %s\n\n' "${latest_stamp}"
+    printf 'Canonical R script templates available in `usr/SAR/scripts/`:\n\n'
+
+    for file in "${r_files[@]}"; do
+      fname="$(basename "${file}")"
+      # Grab the first descriptive comment line if available
+      desc="$(grep -Eim1 '^# *(Purpose|Description|Title):' "${file}" \
+        | sed -E 's/^# *(Purpose|Description|Title):[[:space:]]*//I' || true)"
+
+      if [[ -n "${desc}" ]]; then
+        printf -- '- `%s`: %s\n' "${fname}" "${desc}"
+      else
+        printf -- '- `%s`\n' "${fname}"
+      fi
+    done
+  } > "${out_file}"
+}
+
+if [[ ! -d "${SKILLS_SRC}" ]]; then
+  echo "Error: Skills source directory not found: ${SKILLS_SRC}" >&2
+  exit 1
+fi
+
+# Clean staging directory so stale dated files do not accumulate
+rm -rf "${DIST_DIR}"
+mkdir -p "${DIST_DIR}"
+
+echo "Building skill packages in ${DIST_DIR}..."
+
+for skill in "${SKILLS[@]}"; do
+  src_skill_dir="${SKILLS_SRC}/${skill}"
+  dist_skill_dir="${DIST_DIR}/${skill}"
+
+  if [[ ! -f "${src_skill_dir}/SKILL.md" ]]; then
+    echo "Error: Missing SKILL.md for ${skill} in ${src_skill_dir}" >&2
+    exit 1
+  fi
+
+  mkdir -p "${dist_skill_dir}"
+  cp "${src_skill_dir}/SKILL.md" "${dist_skill_dir}/SKILL.md"
+
+  # Stage any skill-owned markdown attachments stored in ai/skills/<skill>/
+  shopt -s nullglob
+  for attachment in "${src_skill_dir}"/*.md; do
+    [[ "$(basename "${attachment}")" == "SKILL.md" ]] && continue
+    stage_dated_md "${attachment}" "${dist_skill_dir}"
+  done
+  shopt -u nullglob
+
+  # Stage shared canonical attachments owned by specific skills
+  case "${skill}" in
+    sar-stage)
+      for checklist in "${USR_SAR}"/QC-Checklist-[0-6]-*.md; do
+        [[ -f "${checklist}" ]] || continue
+        stage_dated_md "${checklist}" "${dist_skill_dir}"
+      done
+      stage_dated_md "${USR_SAR}/Portfolio_en.md" "${dist_skill_dir}"
+      ;;
+    sar-analyst)
+      generate_stock_script_list "${dist_skill_dir}"
+      ;;
+  esac
+
+  echo "  [OK] ${skill} ($(find "${dist_skill_dir}" -maxdepth 1 -type f | wc -l) files)"
+done
+
+echo "Done. Staged packages are ready in ${DIST_DIR}."
