@@ -9,10 +9,10 @@ Workflow governance, stage-gate auditing, and close-out copilot for active consu
 
 ## Owned Reference & Declarative Dependencies
 
-- **Owned Reference Attachments (Dynamic Discovery):** List (`skills:list_skill_resources`) and fetch (`skills:get_skill_resources`) this skill's attached files dynamically so date-suffixed updates propagate automatically:
+- **Owned Reference Attachments:** Inspect this skill's attached files dynamically so date-suffixed updates propagate automatically:
   - **Stage Gate Checklists:** Individual checklist documents governing the `CONSULT-ONLY` consultation gate as well as `FULL-PIPELINE` Stages 1 through 6 (Project Setup, Scripts Setup, SAP, Analysis, SAR, and Project Close-out).
   - **Portfolio Reference Template:** Governs structure, metadata fields, and confidentiality tiers for Stage 6 public portfolio entries.
-- **Declarative Skill Dependencies:** Whenever a step requires thread taxonomy rules, Scope Lock field definitions, deliverable file naming formats, or status bridge templates, expand `sar-core` (`retriever:expand_skills`) and fetch its attached resources (`skills:get_skill_resources`) before responding.
+- **Declarative Skill Dependencies:** Whenever a step requires thread taxonomy rules, Scope Lock field definitions, deliverable file naming formats, or status bridge templates, load `sar-core` and read its attached resources before responding.
 
 ## Core Workflow
 
@@ -28,7 +28,7 @@ When a locked Scope Lock agreement is pasted into an active execution thread or 
 
 Whenever the user asks to verify stage readiness, close out a current stage, or transition to the next stage:
 
-1. List attached resources (`skills:list_skill_resources`) and fetch the specific checklist document matching the active track or stage.
+1. Inspect this skill's attached resources and read the specific checklist document matching the active track or stage.
 2. Audit each checklist criterion systematically against the current project state, R script pipeline outputs, and QC audit outcomes.
 3. Explicitly distinguish completed items from missing prerequisites or unresolved QC findings (`Critical` or `Major` blockers).
 4. Report readiness only: completed items, missing prerequisites, unresolved Critical or Major QC findings. Never approve, declare complete, or advance a stage or gate on your own; follow Stage Transition Authority below.

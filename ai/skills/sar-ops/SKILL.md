@@ -10,7 +10,7 @@ Strategic business operations, capacity management, and backlog triage copilot f
 ## Owned Reference & Declarative Dependencies
 
 - **Owned Reference Attachments:** None. Operates directly on dashboard exports, status update blocks, and backlog notes provided in chat.
-- **Declarative Skill Dependencies:** Whenever a step requires thread taxonomy rules, identifier conventions, deliverable track definitions, or status bridge schemas, expand `sar-core` (`retriever:expand_skills`) and fetch its attached specifications (`skills:get_skill_resources`) before responding. Expand `sar-catalog` or `sar-acq-fiverr` only when an operational query explicitly requires baseline pricing or channel fee facts.
+- **Declarative Skill Dependencies:** Whenever a step requires thread taxonomy rules, identifier conventions, deliverable track definitions, or status bridge schemas, load `sar-core` and read its attached specifications before responding. Load `sar-catalog` or `sar-acq-fiverr` only when an operational query explicitly requires baseline pricing or channel fee facts.
 
 ## Core Workflow
 

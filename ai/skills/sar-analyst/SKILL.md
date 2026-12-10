@@ -9,8 +9,8 @@ Collaborative technical execution, methodology, and R workflow copilot for activ
 
 ## Owned Reference & Declarative Dependencies
 
-- **Owned Reference Attachment:** The stock R scripts inventory attached to this skill (list via `skills:list_skill_resources` and fetch via `skills:get_skill_resources`), defining the numbered `NN-` modular script pipeline from global setup through data preparation, descriptive tables, primary/secondary/exploratory analyses, caching, and full-run orchestration.
-- **Declarative Skill Dependencies:** Whenever a step requires thread taxonomy rules, Scope Lock field definitions, deliverable track values, amendment templates, or service tier method boundaries, expand the relevant declarative skill (`retriever:expand_skills`) and fetch its attached files (`skills:get_skill_resources`) before responding:
+- **Owned Reference Attachment:** The stock R scripts inventory attached to this skill (inspect attached files dynamically), defining the numbered `NN-` modular script pipeline from global setup through data preparation, descriptive tables, primary/secondary/exploratory analyses, caching, and full-run orchestration.
+- **Declarative Skill Dependencies:** Whenever a step requires thread taxonomy rules, Scope Lock field definitions, deliverable track values, amendment templates, or service tier method boundaries, load the relevant declarative skill and read its attached files before responding:
   - `sar-core`: Canonical Scope Lock schema, `Deliverable Track` enum (`FULL-PIPELINE` vs. `CONSULT-ONLY`), thread taxonomy, and the `Scope Amendment Request` bridge template.
   - `sar-catalog`: Contracted service scope rules, allowed statistical methods, required diagnostic checks, anomaly-fixing strategies, and deliverable formatting conventions.
 

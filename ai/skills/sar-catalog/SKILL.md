@@ -10,7 +10,7 @@ Declarative reference skill holding all active service definitions for the biost
 ## Owned Reference Attachments
 
 - **Service Specification Files:** All service catalog Markdown documents attached to this skill (covering core offerings such as study design and methods planning, univariate analysis, multivariate analysis, and any specialized services added over time).
-- **Dynamic Discovery:** List (`skills:list_skill_resources`) and fetch (`skills:get_skill_resources`) this skill's attached files dynamically so newly added or date-versioned service files are discovered automatically.
+- **Dynamic Discovery:** Inspect this skill's attached files dynamically so newly added or date-versioned service files are discovered automatically.
 
 ## Anatomy of a Service Specification File
 

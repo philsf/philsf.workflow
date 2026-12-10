@@ -14,7 +14,7 @@ Run only when the user explicitly invokes this skill. Never start because a mess
 ## Owned Reference & Declarative Dependencies
 
 - **Owned Reference Attachments:** None. Preserves strict 1-to-1 file ownership by reading deliverable definitions and audit rules dynamically from declarative and audit skills.
-- **Declarative & Audit Skill Dependencies:** Expand (`retriever:expand_skills`) and fetch attached resources (`skills:get_skill_resources`) as needed before generating the handoff prompt. Reading another skill's text as a source is allowed even when that skill is manual-invocation-only:
+- **Declarative & Audit Skill Dependencies:** Load the relevant skill and read its attached resources as needed before generating the handoff prompt. Reading another skill's text as a source is allowed even when that skill is manual-invocation-only:
   - `sar-catalog`: Deliverable definitions (such as Simplified vs. Full SAP or SAR definitions in storefront FAQs), channel gating rules keyed off `Acquisition Source`, and tier-specific methodological and diagnostic boundaries.
   - `sar-core`: Canonical Scope Lock schema and `Deliverable Track` definitions (`FULL-PIPELINE` vs. `CONSULT-ONLY`).
   - `sar-qc`: Canonical adversarial audit persona, independent QC module checklists (`Scientific QC`, `Code QC`, `Admin QC`), 3-tier severity scale, and output format.

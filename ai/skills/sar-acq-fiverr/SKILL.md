@@ -9,7 +9,7 @@ Declarative reference skill encapsulating Fiverr platform rules, commercial fee 
 
 ## Owned Reference Attachments
 
-List (`skills:list_skill_resources`) and fetch (`skills:get_skill_resources`) this skill's attached files dynamically so date-suffixed updates propagate automatically:
+Inspect this skill's attached files dynamically so date-suffixed updates propagate automatically:
 
 - **Fiverr Field Character Limits Reference:** Governs maximum character lengths for chat messages, custom offer descriptions, service/package/extra titles and descriptions, FAQs, and requirement questions, as well as maximum custom extras and FAQs per gig.
 - **Client Chat Templates:** Provides canonical quick-response templates for initial greetings, paid vs. rebated consultation pitches, consultation order descriptions, order acceptance scheduling instructions, consultation delivery summaries, portfolio release permissions, fee objections, mobile file-explanation prompts, out-of-domain declines, academic integrity declines, and silent-order requirements.

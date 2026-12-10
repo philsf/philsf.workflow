@@ -9,7 +9,7 @@ Declarative reference skill establishing the canonical taxonomy, identifier conv
 
 ## Owned Reference Attachments
 
-List (`skills:list_skill_resources`) and fetch (`skills:get_skill_resources`) this skill's attached files dynamically so date-suffixed updates propagate automatically:
+Inspect this skill's attached files dynamically so date-suffixed updates propagate automatically:
 
 - **Core Workflow Specification:** Sole authoritative source for identifier formats, chat thread taxonomy, `Deliverable Track` enum definitions (`FULL-PIPELINE` vs. `CONSULT-ONLY`), sidebar relabeling conventions during lead conversion, and inter-agent bridge schemas (`Scope Amendment Request` and `Operations Manager Status Update`).
 - **Scope Lock & Client Proposal Template:** Canonical two-part agreement schema (`Part I` internal execution and commercial metadata; `Part II` client-facing formal proposal and scope agreement).

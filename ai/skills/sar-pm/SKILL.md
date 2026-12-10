@@ -10,7 +10,7 @@ Interactive commercial scoping, negotiation, and proposal copilot for biostatist
 ## Owned Reference & Declarative Dependencies
 
 - **Owned Reference Attachments:** None. Preserves strict 1-to-1 file ownership by reading the Scope Lock template, taxonomy, catalog services, and channel rules dynamically from declarative skills.
-- **Declarative Skill Dependencies:** Whenever a step requires taxonomy rules, the Scope Lock schema, service definitions, or acquisition channel constraints, expand the relevant declarative skill (`retriever:expand_skills`) and fetch its attached files (`skills:get_skill_resources`) before responding:
+- **Declarative Skill Dependencies:** Whenever a step requires taxonomy rules, the Scope Lock schema, service definitions, or acquisition channel constraints, load the relevant declarative skill and read its attached files before responding:
   - `sar-core`: Canonical Scope Lock and Client Proposal template, thread taxonomy, `Deliverable Track` definitions (`FULL-PIPELINE` vs. `CONSULT-ONLY`), `Scope Amendment Request` structure, and `Operations Manager Status Update` structure.
   - `sar-catalog`: Available service definitions, package tiers, custom extras, storefront descriptions, FAQs, and client intake requirements.
   - `sar-acq-fiverr`: Loaded conditionally when `Acquisition Source: Fiverr` for Fiverr platform constraints, plain-ASCII chat formatting rules, username placeholder conventions, character limits, and canned chat templates.
