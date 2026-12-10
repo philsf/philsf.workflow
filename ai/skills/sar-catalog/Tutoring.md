@@ -1,24 +1,26 @@
 # Tutoring Service
 
+Note: this service is currently disabled, pending full review of teaching materials (including slides).
+
 ## Title
 
 (I will) be your tutor in introductory epidemiology and biostatistics 
 
 ## Packages
 
-This service only defines a single package (labeled BASIC).
+This is not a tiered service, and it only defines a single package.
 
 ### BASIC
 - Title: Online tutoring on design/analysis
 - Description: 
 - $125 / 7d
 
-### STANDARD
+### STANDARD (disabled)
 - Title: 
 - Description: 
 - $X / Xd
 
-### PREMIUM
+### PREMIUM (disabled)
 - Title:
 - Description:
 - $X / Xd
@@ -49,7 +51,7 @@ Check out a list of topics covered in the FAQ and let me know if your needs requ
 
 OBS: I currently offer Q&A sessions only.
 
-Acknowlegment: image licensed under CC-BY Attribution, by http://commons.wikimedia.org/
+Acknowledgment: image licensed under CC-BY Attribution, by http://commons.wikimedia.org/
 
 ## FAQs (always rendered as a single paragraph; max 10)
 

@@ -79,7 +79,7 @@ Your project team will be able to use it to collect the actual data.
 
 No. When you deploy the instrument I design, I will NOT have access to it or your actual patient data.
 
-If you want me to analyse your data, you can export it to a table and place an order in an appropriate gig (I have gigs to address various complexity needs).
+If you want me to analyze your data, you can export it to a table and place an order in an appropriate gig (I have gigs to address various complexity needs).
 
 ## Requirements
 

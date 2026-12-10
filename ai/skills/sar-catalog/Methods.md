@@ -59,7 +59,7 @@ Twice the opportunity to ask questions.
 
 *PS: I offer progressive discounts for bundling services so I can assist you with all phases (Study Design, e-CRF setup, and Final Analysis).*
 
-## FAQs
+## FAQs (always rendered as a single paragraph; max 10)
 
 ### Should I chat with you before placing an order?
 

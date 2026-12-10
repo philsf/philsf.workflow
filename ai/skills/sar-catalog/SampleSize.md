@@ -38,7 +38,7 @@ To do a sample size calculation you first need to decide what you aim to detect 
 It is sometimes hard to define the desired effect size, because:
 
 - if the specified effect is too large, it is easy to fulfill the objectives, but it may hold no value in clinical practice;
-- if the effect is too small you might need to collect a sample so large it is not feasible in your timeframe and resources constraints
+- if the effect is too small you might need to collect a sample so large it is not feasible in your time-frame and resources constraints
 
 I can help you find that sweet spot, so you can plan your study within the practical constraints of your project.
 

@@ -70,7 +70,7 @@ Our tools for that:
 - Difference in proportions test (unpaired)
 - Chi-square test of independence or Fisher's exact test (unpaired)
 - McNemar test of proportions (paired)
-- One-way ANOVA + posthoc tests
+- One-way ANOVA + post-hoc tests
 - Standardized effect size: Cohen's D and h
 - Odds ratios (OR)
 - Risk ratios (RR)
@@ -176,9 +176,9 @@ No extra fee will be charged for doing solid research, but the time for delivery
 
 ### Applies to all analyses
 
-### BASIC
+- Simplified Report (slightly better than an executive summary, should match the deliverables from non-Pro competitors)
 
-Simplified Report (slightly better than an executive summary, should match the deliverables from non-Pro competitors)
+### BASIC
 
 #### Methods
 
@@ -190,7 +190,7 @@ Simplified Report (slightly better than an executive summary, should match the d
 #### diagnostics
 
 - Shapiro-Wilk for normality
-- Levene’s for homogeneity
+- Levene's for homogeneity
 
 Fixing strategies
 
@@ -213,15 +213,15 @@ Fixing strategies
 Fixing strategies
 
 - Outlier Management: Identifying leverage points via boxplots; offering a "Sensitivity Check" (results with and without the outlier) to the client in the report.
-- ANOVA Adjustments: Use of Welch’s ANOVA if Levene’s test fails (homogeneity of variance).
+- ANOVA Adjustments: Use of Welch's ANOVA if Levene's test fails (homogeneity of variance).
 
 ### PREMIUM
 
 #### Methods
 
-- Adds Simple Survival (Kaplan-Meier + Log-rank).
+- Adds Simple Survival Analysis (Kaplan-Meier + Log-rank).
 
 #### Diagnostics
 
-- Proportional Hazards assumption check (Schoenfeld) even for KM to ensure validity.
+- Proportional Hazards assumption check (Schoenfeld test) even for KM to ensure validity.
 
