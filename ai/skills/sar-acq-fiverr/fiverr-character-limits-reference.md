@@ -6,6 +6,8 @@
 
 ---
 
+# Fiverr Field Character Limits
+
 - Service Title: 80
 - Package Title: 35
 - Package Description: 100
@@ -24,3 +26,17 @@ FAQs: 10
 
 
 Verified as of 2026-01-20. Limits may change in the future.
+
+# Fiverr Field Rendering Restrictions
+
+To the user's knowledge, "Service Description" is the only field in Fiverr that renders formatted text (bold, italics, etc).
+All other fields render content in pure text (UTF-8 enabled), which means markdown code is presented as is.
+
+Most fields will preserve whitespaces, so it is possible to use informal structure, like a bulleted list (chat messages and custom offer description fields are examples of this).
+Chat messages will trim trailing whitespace, so excess whitespace before the first character or after the last character will be removed when the message is sent.
+It is presumed that other fields will trim trailing whitespace as well, but that is not a confirmed fact (needs client view to confirm).
+
+Some fields have additional restrictions: FAQs will lump all content into a single block of text, so content needs to be planned around a single paragraph final render.
+Whitespaces used for structure or clarity are visible internally only (e.g., in "Edit field" mode).
+It is presumed that other client-facing fields behave like this as well, like Requirement Questions, but that is not a confirmed fact (needs client view to confirm).
+
