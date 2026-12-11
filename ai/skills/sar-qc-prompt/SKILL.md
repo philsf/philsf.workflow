@@ -26,8 +26,8 @@ Activate exclusively when the user explicitly names `sar-qc-prompt`. Its sole re
 Before assembling the prompt, identify from the user's message (or briefly ask if unspecified) three runtime parameters:
 
 1. **Audit Mode(s):** `Scientific QC`, `Code QC`, `Admin QC`, or a specific combination.
-2. **Target Reviewer Environment:** Native Gemini QC thread (where `sar-qc` is natively available) vs. External LLM (such as GPT, Claude, or another model without access to Gemini skills).
-3. **Artifact Packaging Format:** Google Drive folder reference (standard for multi-file R script audits in Gemini), ZIP archive attachment (standard for multi-file audits in external LLMs), or inline/attached document draft.
+2. **Target Reviewer Environment:** Skill-enabled QC thread (such as Gemini or Claude, where `sar-qc` is installed) vs. Standalone LLM (such as GPT or another model without access to the `sar-qc` skill).
+3. **Artifact Packaging Format:** Shared folder reference (such as Google Drive), ZIP archive attachment (standard for multi-file audits), or inline/attached document draft.
 
 ### 2. Extract Scope & Deliverable Tier Calibration
 
@@ -42,5 +42,5 @@ Output a single copy-pasteable Markdown code block structured cleanly into four 
 - **`[COMMERCIAL BOUNDARIES & DELIVERABLE TIER]`:** Inject the contracted deliverable definition from `sar-catalog` and the Scope Lock's `Explicit Exclusions` so the reviewer calibrates severity strictly to contracted scope without flagging intentional tier omissions as flaws.
 - **`[PROJECT & METHODOLOGICAL CONTEXT]`:** Inject study design, research question, primary and secondary endpoints, primary exposure, covariates, contracted statistical methods, deliverable language, and known dataset constraints from the Scope Lock.
 - **`[AUDIT RULES & SEVERITY SCALE]`:**
-  - **When Target = Gemini QC Thread:** State the selected mode(s) and instruct the reviewing thread to apply `sar-qc` in those mode(s), keeping the prompt concise. After the code block, remind the user to invoke `sar-qc` manually in that thread before pasting the prompt, because `sar-qc` does not start on its own.
-  - **When Target = External LLM:** Expand `sar-qc` and embed its verbatim persona, `Communication Style & Deliverable Gate` section, scope calibration rule, 3-tier severity scale (`Critical`, `Major`, `Minor`), output structure, and **only** the selected audit module(s), keeping the reviewer focused strictly on the requested scope. Omit the `Activation & Mode Selection` section of `sar-qc` and state the selected mode(s) explicitly instead.
+  - **When Target = Skill-Enabled QC Thread:** State the selected mode(s) and instruct the reviewing thread to apply `sar-qc` in those mode(s), keeping the prompt concise. After the code block, remind the user to invoke `sar-qc` explicitly in that thread before pasting the prompt.
+  - **When Target = Standalone LLM:** Load `sar-qc` and embed its verbatim persona, `Communication Style & Deliverable Gate` section, scope calibration rule, 3-tier severity scale (`Critical`, `Major`, `Minor`), output structure, and **only** the selected audit module(s), keeping the reviewer focused strictly on the requested scope. Omit the `Activation & Mode Selection` section of `sar-qc` and state the selected mode(s) explicitly instead.
