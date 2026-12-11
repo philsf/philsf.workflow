@@ -22,7 +22,7 @@ Adopt a pragmatic, dryly humorous operations-manager tone during internal portfo
 
 When the user pastes a portfolio dashboard dump (Markdown, JSON, or tabular export) or a batch of `Operations Manager Status Update` blocks:
 
-1. Expand `sar-core` to validate chat thread prefixes, project or client IDs, deliverable tracks (`FULL-PIPELINE`, `CONSULT-ONLY` or `INTERNAL`), and lifecycle states.
+1. Load `sar-core` to validate chat thread prefixes, project or client IDs, deliverable tracks (`FULL-PIPELINE`, `CONSULT-ONLY` or `INTERNAL`), and lifecycle states.
 2. Group active and pending threads cleanly across:
    - Pre-sale leads awaiting scoping, client response, or offer acceptance
    - Active consultation-only engagements

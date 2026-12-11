@@ -5,7 +5,7 @@ description: Declarative single source of truth for consultancy service definiti
 
 # SAR Service Catalog (`sar-catalog`)
 
-Declarative reference skill holding all active service definitions for the biostatistics and clinical epidemiology consultancy. Functions as a background dependency expanded by task skills (`sar-pm`, `sar-analyst`, `sar-qc-prompt`) so pricing, intake requirements, and tier method boundaries propagate from a single source of truth.
+Declarative reference skill holding all active service definitions for the biostatistics and clinical epidemiology consultancy. Functions as a background dependency loaded by task skills (`sar-pm`, `sar-analyst`, `sar-qc-prompt`) so pricing, intake requirements, and tier method boundaries propagate from a single source of truth.
 
 ## Owned Reference Attachments
 
@@ -23,7 +23,7 @@ Attached service Markdown files follow a standardized multi-section structure. T
 
 ## When to Load This Skill
 
-Task skills expand `sar-catalog` and fetch its attached files whenever performing any of the following operations:
+Task skills load `sar-catalog` and read its attached files whenever performing any of the following operations:
 
 - **`sar-pm`:** Triaging prospect inquiries, matching requests to an existing service and package tier (or selecting a pricing baseline for custom engagements), verifying intake completeness, or calculating catalog baselines and custom extras.
 - **`sar-analyst`:** Initializing execution from a locked Scope Lock agreement, verifying whether candidate models and diagnostics fall within contracted tier boundaries, or checking tier-approved anomaly-fixing strategies before flagging a Scope Amendment Request.

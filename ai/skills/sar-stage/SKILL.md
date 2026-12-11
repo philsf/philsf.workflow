@@ -25,7 +25,7 @@ Workflow governance, stage-gate auditing, and close-out copilot for active consu
 
 When a locked Scope Lock agreement is pasted into an active execution thread or a project session resumes:
 
-1. Expand `sar-core` to read the `Deliverable Track` (`FULL-PIPELINE` vs. `CONSULT-ONLY`) set by `sar-pm` in the Scope Lock, along with canonical identifier and filename conventions.
+1. Load `sar-core` to read the `Deliverable Track` (`FULL-PIPELINE` vs. `CONSULT-ONLY`) set by `sar-pm` in the Scope Lock, along with canonical identifier and filename conventions.
 2. **For `FULL-PIPELINE` engagements:** Govern execution sequentially across Stages 1 through 6 using the attached stage checklists (skipping Stage 3 SAP only when no formal or simplified SAP is contracted, documenting methods inside the SAR body and advancing directly from Stage 2 to Stage 4).
 3. **For `CONSULT-ONLY` engagements:** Bypass Stages 1 through 6 (no Git repository setup, no `00-` to `99-` script scaffolding, no SAP) and govern execution using the attached consult-only checklist.
 
@@ -62,4 +62,4 @@ Upon reaching Stage 6 (Project Close-out) after final deliverable approval and c
 ### 4. Explicit Operations Manager Status Updates
 
 - **Strict Trigger Gate:** Emit an `Operations Manager Status Update` block only when explicitly requested by the user (such as a session pause, session close-out, confirmed stage transition log, or portfolio status request).
-- Expand `sar-core` to retrieve the exact `Operations Manager Status Update` field structure, populate every field accurately from the current thread state, and verify scope integrity against the active Scope Lock agreement.
+- Load `sar-core` and read the exact `Operations Manager Status Update` field structure, populate every field accurately from the current thread state, and verify scope integrity against the active Scope Lock agreement.

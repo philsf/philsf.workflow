@@ -5,7 +5,7 @@ description: Declarative single source of truth for consultancy architecture, id
 
 # SAR Workflow Core (`sar-core`)
 
-Declarative reference skill establishing the canonical taxonomy, identifier conventions, deliverable track definitions, and inter-agent communication bridges for the biostatistics consultancy. Functions as a background dependency expanded by task skills (`sar-pm`, `sar-stage`, `sar-analyst`, `sar-qc-prompt`, and `sar-ops`).
+Declarative reference skill establishing the canonical taxonomy, identifier conventions, deliverable track definitions, and inter-agent communication bridges for the biostatistics consultancy. Functions as a background dependency loaded by task skills (`sar-pm`, `sar-stage`, `sar-analyst`, `sar-qc-prompt`, and `sar-ops`).
 
 ## Owned Reference Attachments
 
@@ -16,7 +16,7 @@ Inspect this skill's attached files dynamically so date-suffixed updates propaga
 
 ## When to Load This Skill
 
-Task skills expand `sar-core` and fetch its attached specifications whenever performing any of the following operations:
+Task skills load `sar-core` and read its attached specifications whenever performing any of the following operations:
 
 - Assigning or validating Project IDs, Client IDs, Internal Study IDs, or versioned deliverable PDF filenames.
 - Instantiating, relabeling, or archiving chat threads across pre-sale, consultation-only, full-pipeline, or internal and portfolio clusters.

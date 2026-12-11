@@ -5,7 +5,7 @@ description: Declarative acquisition channel specification for Fiverr engagement
 
 # SAR Fiverr Acquisition Channel (`sar-acq-fiverr`)
 
-Declarative reference skill encapsulating Fiverr platform rules, commercial fee structure, formatting constraints, character limits, and canned client communication templates. Functions as a background dependency expanded by task skills (`sar-pm`) whenever handling Fiverr-originated leads or orders, isolating platform mechanics from core commercial workflows and service catalogs.
+Declarative reference skill encapsulating Fiverr platform rules, commercial fee structure, formatting constraints, character limits, and canned client communication templates. Functions as a background dependency loaded by task skills (`sar-pm`) whenever handling Fiverr-originated leads or orders, isolating platform mechanics from core commercial workflows and service catalogs.
 
 ## Owned Reference Attachments
 
@@ -25,6 +25,6 @@ Inspect this skill's attached files dynamically so date-suffixed updates propaga
 
 ## When to Load This Skill
 
-Task skills expand `sar-acq-fiverr` and fetch its attached files whenever performing any of the following operations:
+Task skills load `sar-acq-fiverr` and read its attached files whenever performing any of the following operations:
 
 - **`sar-pm`:** Drafting Fiverr chat replies, adapting quick-response templates, validating character counts before pasting proposals or custom offer descriptions into Fiverr UI.

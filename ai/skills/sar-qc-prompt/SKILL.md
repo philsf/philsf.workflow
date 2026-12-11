@@ -1,6 +1,6 @@
 ---
 name: sar-qc-prompt
-description: Assemble a calibrated Quality Control handoff meta-prompt for a Scientific QC, Code QC, or Admin QC round, aimed at a QC thread or an external LLM reviewer. Manual invocation only: run it only when the user explicitly names this skill, never by keyword matching or inference. It prepares the prompt and never audits the artifact itself.
+description: Assemble a calibrated Quality Control handoff meta-prompt for a Scientific QC, Code QC, or Admin QC round, aimed at a skill-enabled QC thread or a standalone LLM reviewer. Manual invocation only: activate exclusively when the user explicitly names `sar-qc-prompt` to package a QC handoff prompt.
 ---
 
 # SAR Quality Control Prompt Builder (`sar-qc-prompt`)
@@ -9,7 +9,7 @@ Meta-prompt and context-packaging copilot for Quality Control handoffs. Used ins
 
 ## Activation
 
-Run only when the user explicitly invokes this skill. Never start because a message mentions "QC", "audit", or "review". This skill only prepares the handoff prompt; performing the audit belongs to `sar-qc`.
+Activate exclusively when the user explicitly names `sar-qc-prompt`. Its sole responsibility is packaging the QC handoff prompt; route general review requests to `sar-analyst` and direct audit execution to `sar-qc`.
 
 ## Owned Reference & Declarative Dependencies
 
@@ -32,7 +32,7 @@ Before assembling the prompt, identify from the user's message (or briefly ask i
 ### 2. Extract Scope & Deliverable Tier Calibration
 
 1. Inspect the active Scope Lock document in the thread (matching the canonical schema in `sar-core`) for `Acquisition Source`, `Deliverable Track`, `Deliverable Language`, `Service & Tier`, `Contracted Deliverables`, `Study Design`, `Research Question`, `Primary Outcomes`, `Secondary Outcomes`, `Exploratory Outcomes`, `Primary Exposure`, `Adjustment & Confounders`, `Scoped Statistical Methodology`, `Explicit Exclusions`, `Target Venue / Audience`, and `Observations & Known Limitations` (read fields by meaning, not exact label).
-2. Expand `sar-catalog` to extract the exact operational definition of the contracted deliverable tier (applying Fiverr storefront FAQ deliverable definitions when `Acquisition Source: Fiverr`, or deferring strictly to Scope Lock terms when `Acquisition Source: Direct`) and the tier's required diagnostic checks.
+2. Load `sar-catalog` to extract the exact operational definition of the contracted deliverable tier (applying Fiverr storefront FAQ deliverable definitions when `Acquisition Source: Fiverr`, or deferring strictly to Scope Lock terms when `Acquisition Source: Direct`) and the tier's required diagnostic checks.
 
 ### 3. Assemble the Copy-Pasteable QC Handoff Prompt
 
