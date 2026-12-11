@@ -237,3 +237,21 @@ Using Fiverr's built-in review extension is always the safer option on your end 
 
 Best,
 Phil
+
+### SAP / Methods ack
+
+Hi {username},
+
+It looks like your project would benefit from a Statistical Analysis Plan (SAP) to document your methodological choices upfront. An SAP can be included in the supplemental materials of your submission, and its main purpose is to address the specific technical details that a strict reviewer or committee may ask for.
+
+You can read more details about how I offer this service on the page below:
+
+https://www.fiverr.com/philsf79/help-you-understand-your-health-sciences-data
+
+Alongside the standalone consultation call (Basic), I offer two SAP options that differ in length and technical depth: "Simplified SAP" (Standard) and "Full SAP" (Premium). There is a detailed comparison in the FAQ section of the page above to help you evaluate which option best fits your needs.
+
+I'd be happy to share examples of both a Simplified SAP and a Full SAP from my portfolio so you can see the difference in length and detail firsthand. If you also plan to move forward with the data analysis, I can bundle your preferred SAP tier into a single custom offer for the full project.
+
+Let me know if you'd like to see those examples, and tell me a bit more about your study and target journal or committee so I can point you to the right option.
+
+Phil
