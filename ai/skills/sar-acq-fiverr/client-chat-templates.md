@@ -2,7 +2,7 @@
 # File: client-chat-templates.md
 # Author: Felipe Figueiredo
 # Created: 2026-11-24
-# Last update: 2026-11-24
+# Last update: 2026-12-11
 
 ---
 
