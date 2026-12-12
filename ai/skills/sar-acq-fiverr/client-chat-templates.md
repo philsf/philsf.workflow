@@ -2,7 +2,7 @@
 # File: client-chat-templates.md
 # Author: Felipe Figueiredo
 # Created: 2026-11-24
-# Last update: 2026-11-24
+# Last update: 2026-12-11
 
 ---
 
@@ -213,4 +213,45 @@ The final deliverable is a detailed, publication-ready report, transparent and v
 You can decide if you feel comfortable specifying the analysis parameters yourself. Let me know if you change your mind about the consultation.
 
 Thanks!
+Phil
+
+### Delivery: Post-delivery friction on review time-frame
+
+Hi {username},
+
+I completely understand that the report takes time to digest and review with your team.
+
+First, to clarify the 3-day window: that timer only governs Fiverr's automatic order completion, not our closing Zoom walk-through. Since Fiverr lets us launch Zoom directly in our chat at any time (even after an order is closed), we can schedule our call whenever best fits your calendar.
+
+If you would like to keep the order open while you review the files, Fiverr lets you extend the review period by up to 5 days at a time without triggering a revision request:
+
+1. Open the order page and click "No, I'm not ready yet".
+2. Select "I need more time to review".
+
+You can repeat this extension if needed, and I will not need to re-deliver. Official Fiverr guide:
+https://help.fiverr.com/hc/en-us/articles/37552517993105-The-complete-guide-to-your-Fiverr-order-Statuses-and-process#h_01KTRFVP6E289SPQWNESJ8CJAF
+
+Alternatively, if you need more time than that and prefer to close the order now, I give you my personal guarantee that I will still be available to hold our closing Zoom walk-through and answer all your questions on your schedule. Just to be completely transparent about how Fiverr works: closing the order releases the payment from Fiverr escrow to me, which means you trade Fiverr's platform protection for my personal commitment as a consultant to follow through on our call.
+
+Using Fiverr's built-in review extension is always the safer option on your end because while the order stays active Fiverr's protection will still be enforced for any freelancer. Either way, let me know what works best for you!
+
+Best,
+Phil
+
+### SAP / Methods ack
+
+Hi {username},
+
+It looks like your project would benefit from a Statistical Analysis Plan (SAP) to document your methodological choices upfront. An SAP can be included in the supplemental materials of your submission, and its main purpose is to address the specific technical details that a strict reviewer or committee may ask for.
+
+You can read more details about how I offer this service on the page below:
+
+https://www.fiverr.com/philsf79/help-you-understand-your-health-sciences-data
+
+Alongside the standalone consultation call (Basic), I offer two SAP options that differ in length and technical depth: "Simplified SAP" (Standard) and "Full SAP" (Premium). There is a detailed comparison in the FAQ section of the page above to help you evaluate which option best fits your needs.
+
+I'd be happy to share examples of both a Simplified SAP and a Full SAP from my portfolio so you can see the difference in length and detail firsthand. If you also plan to move forward with the data analysis, I can bundle your preferred SAP tier into a single custom offer for the full project.
+
+Let me know if you'd like to see those examples, and tell me a bit more about your study and target journal or committee so I can point you to the right option.
+
 Phil
