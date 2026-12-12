@@ -1,8 +1,8 @@
 # Fiverr Field Character Limits
-# File: fiverr-character-limits-reference.md
+# File: fiverr-field-specifications.md
 # Author: Felipe Figueiredo
 # Created: 2026-01-20
-# Last update: 2026-11-25
+# Last update: 2026-12-11
 
 ---
 
