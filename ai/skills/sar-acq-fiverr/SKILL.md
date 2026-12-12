@@ -5,11 +5,11 @@ description: Declarative acquisition channel specification for Fiverr engagement
 
 # SAR Fiverr Acquisition Channel (`sar-acq-fiverr`)
 
-Declarative reference skill encapsulating Fiverr platform rules, commercial fee structure, formatting constraints, character limits, and canned client communication templates. Functions as a background dependency expanded by task skills (`sar-pm`) whenever handling Fiverr-originated leads or orders, isolating platform mechanics from core commercial workflows and service catalogs.
+Declarative reference skill encapsulating Fiverr platform rules, commercial fee structure, formatting constraints, character limits, and canned client communication templates. Functions as a background dependency loaded by task skills (`sar-pm`) whenever handling Fiverr-originated leads or orders, isolating platform mechanics from core commercial workflows and service catalogs.
 
 ## Owned Reference Attachments
 
-List (`skills:list_skill_resources`) and fetch (`skills:get_skill_resources`) this skill's attached files dynamically so date-suffixed updates propagate automatically:
+Inspect this skill's attached files dynamically so date-suffixed updates propagate automatically:
 
 - **Fiverr Field Character Limits Reference:** Governs maximum character lengths for chat messages, custom offer descriptions, service/package/extra titles and descriptions, FAQs, and requirement questions, as well as maximum custom extras and FAQs per gig.
 - **Client Chat Templates:** Provides canonical quick-response templates for initial greetings, paid vs. rebated consultation pitches, consultation order descriptions, order acceptance scheduling instructions, consultation delivery summaries, portfolio release permissions, fee objections, mobile file-explanation prompts, out-of-domain declines, academic integrity declines, and silent-order requirements.
@@ -25,6 +25,6 @@ List (`skills:list_skill_resources`) and fetch (`skills:get_skill_resources`) th
 
 ## When to Load This Skill
 
-Task skills expand `sar-acq-fiverr` and fetch its attached files whenever performing any of the following operations:
+Task skills load `sar-acq-fiverr` and read its attached files whenever performing any of the following operations:
 
 - **`sar-pm`:** Drafting Fiverr chat replies, adapting quick-response templates, validating character counts before pasting proposals or custom offer descriptions into Fiverr UI.
