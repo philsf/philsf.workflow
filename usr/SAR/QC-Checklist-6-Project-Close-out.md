@@ -21,8 +21,9 @@ Github Portfolio.md
 - [ ] Scope (study type and primary technique)
 - [ ] Title (final)
 - [ ] Objective (final)
-- [ ] If confidential: All public links/files suppressed
-- [ ] Adapt/export portolio item to the github.io site
+- [ ] Verify Portfolio Release Policy in Scope Lock (Option A: Public Document default, or any client-requested update to Option B: Delayed, Option C: Redacted, or Option D: Confidential)
+- [ ] If Option B/C/D: Enforce embargo date, PDF redaction, or suppression of all public links/files
+- [ ] Adapt/export portfolio item to the github.io site
 
 Administrative
 
