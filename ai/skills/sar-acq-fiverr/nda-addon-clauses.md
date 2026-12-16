@@ -6,29 +6,42 @@
 
 ---
 
-NOTE: this placeholder is made available pre-alpha development to satisfy skill definition including all reference files.
-Alpha development of this reference file will be conducted within a real-world client negotiation PM thread.
-At the end of this negotiation, client feedback will be inforporated into a Beta development that will be incorporated into the skill git versioning.
+NOTE: this placeholder is an alpha release, to be stress-tested.
+Alpha development of this reference file was be conducted within a real-world client negotiation PM thread.
+If the prospect client reviews and reacts to it, client's feedback will be inforporated into a Beta release that will be incorporated into the skill git versioning.
+In the scenario that the prospect client ghosts, stress-testing from alpha to beta will be conducted in a debate with a Panel of LLMs.
 
-## Modular Confidentiality Clauses for `Scope Lock Part II`
+# Fiverr Scope-Locked NDA Add-On Clauses
 
-When a Fiverr prospect requests explicit written confidentiality terms beyond Fiverr's baseline Terms of Service, append the relevant clauses below under Section 2 (`SERVICE OVERVIEW, PRICING & TERMS`) of `Scope Lock Part II`:
+## Usage Rules
 
-### Clause A: Explicit Order Non-Disclosure Covenant
-"All raw datasets, variable codebooks, unpublished clinical protocols, and preliminary statistical outputs shared by the Client under this engagement constitute Confidential Information. The Consultant shall use Confidential Information solely to execute the contracted Scope Lock deliverables and shall not disclose, redistribute, or publish raw data or identifiable study materials to any third party."
+* **Hold in Reserve:** Present `nda-baseline.md` first. Append only the specific modular clause(s) needed to address an explicit client request or constraint.
+* **Scope Lock & Pricing Integration:** Any add-on clause that restricts standard workflow tooling or portfolio attribution requires mutual confirmation in Fiverr chat, entry in the engagement Scope Lock, and an agreed scope/fee adjustment ("corporate tax") commensurate with the operational overhead.
 
-### Clause B: AI & Third-Party Tool Processing Restriction
-- **Standard De-Identified Structural Assistance (Default):** Raw client datasets and patient-level records are never uploaded to external LLM services. Where AI tools are used to review generic R syntax or refine prose structure, inputs are stripped of client names, institutional identifiers, and raw data values.
-- **Strict Zero-AI Opt-Out (On Client Request):** "Upon Client request recorded in this Scope Lock, no study text, protocol excerpts, variable names, or draft outputs from this engagement shall be entered into any external AI or large language model interface."
+---
 
-### Clause C: Post-Delivery Data Retention & Purge
-"Following final order acceptance and completion of the post-delivery review window, the Consultant will permanently delete local working copies of raw client datasets upon written request from the Client, retaining only anonymized administrative records required for tax and accounting compliance."
+## Modular Clauses Available for Inclusion
 
-### Clause D: Portfolio Visibility Override (`Options B, C, or D`)
-Replaces the default `Option A: Public Document` in `Scope Lock Part II` with the client's chosen restriction:
-- **Option B (Delayed Release):** Portfolio listing remains metadata-only until `[YYYY-MM-DD or formal journal publication]`, after which the agreed report PDF may be posted.
-- **Option C (Redacted PDF):** Portfolio publishes a sanitized version with client names, institution names, proprietary drug/device identifiers, and sensitive numbers redacted.
-- **Option D (Confidential Metadata-Only):** No PDF, tables, or downloadable files are published; only a high-level anonymized summary of the study design and statistical method appears in the portfolio.
+### 1. Restriction on Remote Storage and Sync of Raw Data
 
-## Escalation Boundary (External Legal Contracts)
-Custom institutional Master Services Agreements (MSAs), bilateral contracts requiring external legal review, or off-platform wet-ink execution fall outside standard Fiverr gig scope. Flag such requests for custom scoping or Direct engagement triage.
+If the Client requires raw data files to remain off commercial cloud backup/sync services, replace the second and third sentences of the first paragraph in Section 3 (Tools, Storage and Data Protection) with:
+
+- Raw Client Data is stored and processed locally on encrypted primary laptop storage media and is excluded from commercial cloud backup and synchronization services.
+
+### 2. Exclusion of Raw Data from AI Processing (Preserves Scientific QC)
+
+If the Client requires assurance that row-level data is never entered into AI tools, while preserving AI-assisted methodological brainstorming and quality review on study designs, aggregate summaries, and draft prose, append this sentence to the last paragraph of Section 3 (Tools, Storage and Data Protection):
+
+- Raw datasets and individual-level records are strictly excluded from AI processing.
+
+### 3. Scheduled Local Working-Directory Purge (with Backup Carve-Out)
+
+If the Client requests post-delivery deletion of raw study datasets from the Consultant's workstation, append this paragraph to Section 3 (Tools, Storage and Data Protection):
+
+- Within `[30 / 60 / 90]` calendar days following final order acceptance (or upon earlier written request after order completion), the Consultant will permanently delete raw Client Data files from the active local project directory and local raw-data version control repository. The Client acknowledges that encrypted, incremental system-level backups cannot be selectively altered without compromising archive integrity and will expire only through normal backup rotation (subject also to the third-party platform storage terms in Section 1).
+
+### 4. Stealth Engagement: Full Portfolio Omission (High-Friction Surcharge)
+
+If the Client requires complete omission of the engagement from the Consultant's public portfolio website (waiving the Required Baseline Metadata in Section 4), replace the `Required Baseline Metadata` subsection of Section 4 (Portfolio Release and Confidentiality Options) with:
+
+- Upon mutual agreement recorded in the Scope Lock, no public portfolio entry, title, completion date, client attribution, or deliverable file will be published on the Consultant's public portfolio website. The Consultant retains the right to reference anonymized, non-identifying methodological experience privately during prospective client consultations without disclosing the Client's identity, proprietary study context, or unpublished findings.
