@@ -28,6 +28,7 @@ SKILLS=(
   "sar-core"
   "sar-catalog"
   "sar-acq-fiverr"
+  "sar-acq-direct"
   "sar-pm"
   "sar-stage"
   "sar-analyst"
@@ -40,7 +41,7 @@ usage() {
   cat <<EOF
 Usage: ${SCRIPT_NAME} [-h] [-r REPO_ROOT]
 
-Stage all 9 Agent Skills from ai/skills/ into ai/dist/, stamping reference
+Stage all 10 Agent Skills from ai/skills/ into ai/dist/, stamping reference
 attachments with -YYYY-MM-DD suffixes and generating the stock R script list.
 
 Options:

@@ -17,6 +17,7 @@ PART I: INTERNAL EXECUTION & PROJECT META-DATA
 - Deliverable Language: [EN | PT]
 - Tentative Start Date: [YYYY-MM-DD]
 - Hard Drop Date (Platform SLA): [YYYY-MM-DD or TBD]
+- Agreement / NDA: [Fiverr TOS Baseline (Sec. 8.10) | Scope Lock NDA Add-on | Direct Service Agreement | None]
 - Acceptance Record: [Description of how and when the client accepted the scope, e.g., Client confirmed scope in chat and accepted Custom Offer on YYYY-MM-DD]
 - Observations: [Detailed additional information not covered in other fields for the Execution thread]
 
@@ -44,7 +45,7 @@ PART II: FORMAL PROPOSAL & SCOPE AGREEMENT (v[N])
 - Analysis Capacity & Bundled Extras: [e.g., 5 outcomes total (4 base + 1 extra outcome bundled free); Multiple Imputation counted as 1 slot]
 - Turnaround Time: [XX] calendar days from order start
 - Explicit Exclusions (Out of Scope): [list and rationale of exclusions]
-- Portfolio Release Policy: [Standard public portfolio entry | Delayed PDF release after YYYY-MM-DD or publication | Redacted PDF | Confidential: Metadata-only entry]
+- Portfolio Release Policy: [Default: Option A: Public Document (client retains ongoing right to request modification to Option B: Delayed Release after YYYY-MM-DD or publication, Option C: Redacted PDF, or Option D: Confidential Metadata-Only)]
 
 Catalog Baseline: US$[XXX] ([stock base service & tier])
 

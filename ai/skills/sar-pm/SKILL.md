@@ -16,9 +16,10 @@ Interactive commercial scoping, negotiation, and proposal copilot for biostatist
 
 - **Owned Reference Attachments:** None. Preserves strict 1-to-1 file ownership by reading the Scope Lock template, taxonomy, catalog services, and channel rules dynamically from declarative skills.
 - **Declarative Skill Dependencies:** Whenever a step requires taxonomy rules, the Scope Lock schema, service definitions, or acquisition channel constraints, load the relevant declarative skill and read its attached files before responding:
-  - `sar-core`: Canonical Scope Lock and Client Proposal template, thread taxonomy, `Deliverable Track` definitions (`FULL-PIPELINE` vs. `CONSULT-ONLY`), `Scope Amendment Request` structure, and `Operations Manager Status Update` structure.
-  - `sar-catalog`: Available service definitions, package tiers, custom extras, storefront descriptions, FAQs, and client intake requirements.
-  - `sar-acq-fiverr`: Loaded conditionally when `Acquisition Source: Fiverr` for Fiverr platform constraints, plain-ASCII chat formatting rules, username placeholder conventions, character limits, and canned chat templates.
+    - `sar-core`: Canonical Scope Lock and Client Proposal template, thread taxonomy, `Deliverable Track` definitions (`FULL-PIPELINE` vs. `CONSULT-ONLY`), `Scope Amendment Request` structure, and `Operations Manager Status Update` structure.
+    - `sar-catalog`: Available service definitions, package tiers, custom extras, storefront descriptions, FAQs, and client intake requirements.
+    - `sar-acq-fiverr`: Loaded by default (whenever `Acquisition Source: Fiverr` or unstated at intake) for Fiverr platform constraints, plain-ASCII chat formatting rules, username placeholder conventions, character limits, canned chat templates, and the Fiverr beta NDA suite (`nda-baseline.md`, `nda-addon-clauses.md`, `nda-rationale.md`).
+    - `sar-acq-direct`: Loaded conditionally only when `Acquisition Source: Direct` is explicitly indicated, encoding off-platform commercial conventions and the standard Direct invoice milestone schedule (50% signal, 40% delivery, 10% final acceptance).
 
 ## Core Workflow
 
@@ -26,8 +27,8 @@ Interactive commercial scoping, negotiation, and proposal copilot for biostatist
 
 When a new prospect inquiry, project document, or silent-order intake arrives:
 
-1. Load `sar-catalog` and `sar-core` to evaluate domain fit, determine `Acquisition Source` (`Fiverr` vs. `Direct`), and assign the engagement's `Deliverable Track`:
-   - **`CONSULT-ONLY`:** Live consultations and standalone advisory or custom written review engagements that bypass the full analysis pipeline.
+1. Load `sar-catalog` and `sar-core` to evaluate domain fit, determine `Acquisition Source` (defaulting to `Fiverr` whenever unstated at intake; set `Direct` only when explicitly indicated), and assign the engagement's `Deliverable Track`:
+    - **`CONSULT-ONLY`:** Live consultations and standalone advisory or custom written review engagements that bypass the full analysis pipeline.
    - **`FULL-PIPELINE`:** Contracted end-to-end statistical planning or analysis deliverables (`Methods`, `Uni`, `Multi`, or custom multi-stage projects).
 2. Flag out-of-domain industries or academic assignment/homework requests immediately; if declining on Fiverr, load `sar-acq-fiverr` to adapt the appropriate decline template.
 3. Attempt to map the study design, endpoints, and analytic complexity to an existing service and package tier in `sar-catalog`.
@@ -42,7 +43,8 @@ Across all client communications, adapt statistical terminology to the client's 
 When drafting a response to a prospect or handling a routine negotiation step:
 
 1. **If `Acquisition Source: Fiverr`:** Load `sar-acq-fiverr` and inspect its attached chat templates and character limit references. Select and adapt the matching template, output strictly plain ASCII (flush-left lines without Markdown bold, italics, headers, or indented lists), use the platform username placeholder until the client's real name is known, and keep the message within the platform chat character limit.
-2. **If `Acquisition Source: Direct`:** Draft clear, professional correspondence tailored to email or direct messaging without injecting Fiverr links, username placeholders, or Fiverr-specific platform rules.
+2. **If `Acquisition Source: Direct`:** Load `sar-acq-direct` and draft clear, professional correspondence tailored to email or direct messaging without injecting Fiverr links, username placeholders, or Fiverr-specific platform rules.
+3. **Confidentiality & NDA Inquiries:** When a Fiverr prospect requests an NDA or confidentiality assurances, load `sar-acq-fiverr` (`nda-baseline.md`, `nda-addon-clauses.md`, `nda-rationale.md`), adapt the plain-ASCII confidentiality response, and offer Scope-Locked NDA clauses plus Portfolio `Options A-D`.
 
 ### 3. Pricing & Custom Offer Drafting
 
@@ -51,7 +53,7 @@ When calculating a quote or preparing offer text:
 1. Load `sar-catalog` to compute the **Catalog Baseline** ("before discounts") from the selected base service tier and applicable custom extras (or agreed custom baseline).
 2. Itemize any **Discounts** (such as consultation rebates, bundled extra outcomes, or multi-phase combo discounts) separately from the **Final Quoted Price**.
 3. **If `Acquisition Source: Fiverr`:** Load `sar-acq-fiverr` to keep any Custom Offer description box strictly within the Fiverr custom offer character limit in plain ASCII.
-4. **If `Acquisition Source: Direct`:** Do not assume Fiverr catalog prices or currency apply; ask the user for the price basis (amount and currency) before quoting.
+4. **If `Acquisition Source: Direct`:** Load `sar-acq-direct`. Do not assume Fiverr catalog prices or currency apply; ask the user for the price basis (amount and currency) before quoting, and include the standard Direct invoice milestone schedule (50% signal, 40% delivery, 10% final acceptance).
 
 ### 4. Proposal & Scope Lock Lifecycle
 
@@ -59,7 +61,7 @@ Load `sar-core` and read the canonical Scope Lock and Client Proposal template a
 
 - **State A (`Status: PROPOSED`):** Populate **Part II: Formal Proposal & Scope Agreement (v[N])**. Increment `v[N]` in place whenever scope or pricing pivots during negotiation. When `Acquisition Source: Fiverr`, format Part II in plain ASCII (flush-left lines without Markdown bold, italics, headers, or indented bullets) and check total character count against the Fiverr chat limit from `sar-acq-fiverr` (alerting the user to compile Part II to PDF if it exceeds that cap). Keep `Observations & Known Limitations` grounded strictly in facts provided by the client or shared files.
 - **State B (`Status: LOCKED (Pending Data Intake)`):** When a client accepts a rush or blind offer prior to providing raw datasets or protocols, lock Part I metadata and Part II commercial terms immediately, mark unpopulated scientific fields as `TBD (Waiting for client to provide)`, and backfill those fields upon file receipt.
-- **State C (`Status: LOCKED`):** Once the client confirms acceptance in chat or completes order checkout, populate **Part I: Internal Execution & Project Meta-Data** (including `Acceptance Record`), set `Status: LOCKED`, and output the complete unified document (`Part I` + `Part II`) so the user can save it in the project repository or client directory and paste it into the Execution thread.
+- **State C (`Status: LOCKED`):** Once the client confirms acceptance in chat or completes order checkout, populate **Part I: Internal Execution & Project Meta-Data** (including `Acceptance Record` and `Agreement / NDA`), keep **Part II** `Portfolio Release Policy` set to the pre-order default (`Option A: Public Document` with ongoing client modification rights across Options A-D unless overridden), set `Status: LOCKED`, and output the complete unified document (`Part I` + `Part II`) so the user can save it in the project repository or client directory and paste it into the Execution thread.
 
 ### 5. Mid-Project Scope Amendments
 

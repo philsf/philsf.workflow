@@ -15,4 +15,5 @@ Focus: Repository initialization and the "Contract" with the client.
 - [ ] Title (provisional)
 - [ ] Objective (provisional)
 - [ ] Objectives match the Proposal scope
-- [ ] GitHub Visibility: Public/Private/Confidentiality status matches the contract.
+- [ ] Agreement / NDA & Portfolio Release Policy recorded from Scope Lock (default Option A: Public Document unless overridden)
+- [ ] GitHub Visibility & `.gitignore` data isolation match the Scope Lock contract
