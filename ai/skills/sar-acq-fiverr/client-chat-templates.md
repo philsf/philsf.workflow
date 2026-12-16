@@ -71,19 +71,48 @@ I will send a custom offer to do the main analysis for you.
 
 Phil
 
+### Negotiation: Confidentiality & NDA inquiry (Turn 1 - Qualification)
+
+Hi {username},
+
+On the NDA: yes, I can enter a confidentiality agreement, and I have a standard agreement tailored to my workflow that I can share once I know what specific guarantees you need. To set expectations upfront, I operate as a solo consultant on one laptop under Fiverr's marketplace policies (where explicit written confirmation in Fiverr chat serves as our binding record). My workflow relies on commercial cloud backups and commercial AI tools for methodological brainstorming and text quality review (without submitting raw or individual-level data). I also maintain a public portfolio of completed work: publishing is the default in my agreement, though you can freely choose a delayed release, a redacted version, or a metadata-only entry. If your needs fit that solo-consultant setup, my agreement should cover you; if your organization requires enterprise IT or B2B contract controls, we can recognize the mismatch early with no hard feelings.
+
+What specific confidentiality guarantees do you or your team need for this project?
+
+Phil
+
+### Negotiation: Sharing Baseline NDA PDF (Turn 2)
+
+Hi {username},
+
+Thank you for clarifying your confidentiality requirements. Rather than signing an enterprise-style contract designed for organizations with dedicated IT infrastructure, I am attaching my Non-Disclosure, Data Protection, and Portfolio Agreement (PDF) built specifically for Fiverr consulting engagements. It covers strict non-disclosure, local R execution, raw-data isolation, your perpetual license to use and publish the deliverables, and four portfolio options (Option A: Public [default], Option B: Delayed until publication/date, Option C: Redacted, or Option D: Confidential metadata-only, which you can update at any time).
+
+Please review the attached PDF and let me know if these terms work for your team, or if you need any specific add-on restrictions recorded in our Scope Agreement.
+
+Phil
+
 ### Negotiation: portfolio permission
 
-On the portfolio: I usually ask for permission to show samples of my work that are relevant to a prospective client, just as I did with you in our initial talk. The portfolio is published online on my website to showcase my expertise to future clients or collaborators, and I often share selected documents from there when talking to people here. If you are unsure if you are allowed to have that exposure, I can offer a few options:
+On the portfolio: I publish selected samples of completed work on my academic and consulting website to demonstrate statistical methods to future clients and collaborators. By default, our scope agreement includes Option A (Public Document), and you retain the ongoing right at any time before or after delivery to switch to a more restrictive option if your institution or publication timeline requires it:
 
-- you can allow me to publish on a later date, in which case the page will live without the document (for example [1])
-- you can allow the publishing of a redacted version of the report (for example [2])
-- you don't permit publishing the document at all (for example [3])
+- Option A: Public Document (default full report entry)
+- Option B: Delayed Release, where the page goes live without the document until an agreed date or journal publication (example [1])
+- Option C: Redacted PDF, removing identifying names, institutions, or sensitive numbers (example [2])
+- Option D: Confidential Metadata-Only, with no report file published at all (example [3])
 
-I will respect your decision whatever you prefer.
+Just let me know which option fits your requirements, and you can update that choice at any stage.
 
 1. https://philsf-biostat.github.io/portfolio/SAR-2021-021/
 2. https://philsf-biostat.github.io/portfolio/SAR-2022-035/
 3. https://philsf-biostat.github.io/portfolio/SAR-2022-030/
+
+### Negotiation: Enterprise B2B / HIPAA Mismatch Exit
+
+Hi {username},
+
+Thank you for laying out your compliance requirements so clearly. Because your organization requires enterprise B2B contract terms and IT controls that fall outside what a solo freelancer operating under Fiverr's marketplace policies can provide, it looks like there is a structural mismatch here through no fault on either side. I appreciate you reaching out, and I wish your team the best with the study.
+
+Phil
 
 ## Bad negotiation
 
