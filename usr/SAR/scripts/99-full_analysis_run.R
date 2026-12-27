@@ -74,7 +74,9 @@ source("02 scripts/73_output_exploratory1_plot.R")
 source("02 scripts/95_cache_results.R") # Run last to save all objects
 
 # Output Rendering
-# source("02 scripts/90_outputs_tables.R") # Renders final tables to Excel (only manual!)
+# Excel files have dated metadata that change at every execution, even when no content changes, making git sad
+# restrict execution of 90- to final delivery only
+# source("02 scripts/90_outputs_tables.R") # Renders final tables to Excel
 source("02 scripts/91_outputs_plots.R")  # Renders final plots to PNGs
 
 message("Full pipeline executed. All results cached and final outputs saved.")
