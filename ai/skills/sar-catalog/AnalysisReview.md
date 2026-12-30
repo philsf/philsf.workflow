@@ -2,13 +2,13 @@
 
 ## Title
 
-(I will) review your AI or draft statistical analysis for clinical research
+(I will) review your AI-generated or preliminary data analysis for clinical research
 
 ## Packages
 
 ### BASIC
 - Title: Plausibility & Methods Review
-- Description: Design, assumptions, and results review with minimal R checks. Simplified Technical Report.
+- Description: Design, assumptions, and results review ~~with minimal R checks~~. Simplified Technical Report.
 - $200 / 7d
 
 ### STANDARD
@@ -32,7 +32,7 @@ The mandatory "I will" prefix will be suppressed below, and only the field text 
 - PREMIUM: 10d / $250
 
 ### Complexity Upgrade
-- evaluate a complex study design (repeated measures, clustered or longitudinal data, multiple raters per case, or complex survey weights).
+- evaluate a complex study design (repeated measures, clustered or longitudinal data).
 - $125 / +4d
 
 ### Additional Analysis
@@ -57,7 +57,7 @@ Modern AI tools handle simple, textbook-clean analyses well. Where manuscripts b
 
 How we work (written Technical Report in PDF/DOCX):
 
-- BASIC: Review of study design, assumptions, and output tables with minimal R sanity checks.
+- BASIC: Review of study design, assumptions, and output tables.
 - STANDARD: Adds read-only review of your R, Python, or SPSS/Stata script and logs, plus a 60-min debrief call.
 - PREMIUM: Adds manuscript draft and Reviewer 2 comment triage, plus a prioritized rebuild plan.
 
@@ -69,39 +69,63 @@ This service evaluates validity and plausibility; it does not rerun full models.
 
 ### Should I chat with you before placing an order?
 
-Yes, please! I love seeing your research question and sample outputs before you order. That lets me confirm whether a review is worth your budget, point you to the right package, or send a Custom Offer if a fresh R analysis makes more sense.
+Yes, please! I love seeing your research question and sample outputs before you order.
+That lets me confirm whether a review is worth your budget, point you to the right package, or send a Custom Offer if a fresh R analysis makes more sense.
 
 ### What is the deliverable for this service?
 
-Every tier delivers a formal Technical Evaluation Report (PDF/DOCX) with a clear verdict (Go, Revise, or Rebuild), prioritized findings, and minimal R sanity checks. STANDARD and PREMIUM also include a 60-minute recorded Zoom debrief call.
+Every tier delivers a formal Technical Evaluation Report (PDF/DOCX) with a clear verdict (Go, Revise, or Rebuild), and prioritized findings.
+STANDARD and PREMIUM also include a 60-minute recorded Zoom debrief call.
 
-### Will you rerun my models or verify that every number is exact?
+### Will you rerun my analyses or verify that every number is exact?
 
-No. This service evaluates methodological validity and output plausibility, not full replication. I run minimal R sanity checks (counts, missingness, separation, simple bounds), not full regressions. If your draft needs a fresh analysis, we book it separately.
-
-### Can you review code written in Python, SPSS, Stata, or R?
-
-I run my own sanity checks exclusively in R. In STANDARD and PREMIUM, I perform a read-only inspection of Python, SPSS, Stata, or R scripts to check model formulas, function calls, and parameter choices. I do not debug, execute, or edit non-R code.
+No. This service evaluates methodological validity and output plausibility, not full replication.
+I may run minimal sanity checks if required (counts, missingness, separation, simple bounds), not full analysis replication.
+If you are interested in a professional fresh analysis, I am happy to scope one for you under my other services here.
 
 ### What if ChatGPT generated my tables without any script or raw logs?
 
-Without code and raw software logs, no one can trace how individual numbers were computed. I can still check your tables and manuscript for obvious red flags in BASIC or PREMIUM, though a clean fresh R analysis is usually the faster and safer path.
+Without code and raw software logs, no one can trace how individual numbers were computed, and hallucination cannot be ruled out in those cases.
+I can still check your tables and manuscript for obvious red flags, and tell you why it's wrong and how easy it would be to fix it.
+[~~though a clean fresh R analysis is usually the faster and safer path for scientific validity.~~] <- good, but dropped due to space limitations
 
 ### What if your review concludes my analysis is invalid and must be redone?
 
-You are paying for an honest, independent verdict before peer review. The review order is fulfilled once the Technical Report documents what failed and why. If you then book a fresh analysis in my Univariate or Multivariate service, I offer a returning-client bundle discount.
+That is the question, isn't it?
+You are paying for an honest, independent verdict before formal peer review by your journal or advisory board.
+~~The review order is fulfilled once the Technical Report documents what failed and why.~~
+I will recommend alternative methodological approaches, when it makes sense, and the recommendation will be a PASS / CONDITIONAL / FAIL verdict per finding.
 
-### Can you review a draft I ran myself without using AI?
+[~~If you decide to book a fresh analysis in either my Univariate or Multivariate services, I am happy to discuss a returning-client bundle discount.~~] <- good, but dropped due to space limitations
 
-Yes! Pricing is based on the artifacts reviewed and study complexity, not on whether a person or an AI tool generated the draft. Whether you ran preliminary models in R or SPSS, or tried an AI assistant, you receive the same rigorous methodological check.
+### Can you fix my data analysis for me?
 
-### Will you preserve inaccurate software claims or endorse questionable data?
+I'll be glad to!
+A clean fresh analysis is usually the faster and safer path for scientific validity.
+If you decide to book a fresh analysis in either my Univariate or Multivariate services, I am happy to discuss a returning-client bundle discount after scoping the study design.
 
-No. I follow strict scientific integrity standards. I will not endorse fabricated data or preserve inaccurate software claims (such as listing SPSS when an AI chat generated the results). Any clean rebuild or revision must report the true software and methods used.
+### Can you review a preliminary analysis I ran myself without using AI?
 
-### Do you use AI tools in your own consulting workflow?
+Yes! Pricing is based on the artifacts reviewed and study complexity, not on whether a person or an AI tool generated the draft.
+Whether you ran preliminary models in R or SPSS, or tried an AI assistant, you receive the same rigorous methodological check.
 
-All sanity checks and statistical calculations run locally in deterministic R scripts, never inside an LLM. I may use commercial AI strictly for editorial wording or brainstorming, never on raw data. Written raw-data AI exclusion terms are available on request.
+[Note that my expertise lies in Clinical Research, and I might be unfamilair with terminology from other fields.] <- I want this, but it doesn't fit the field limit
+
+### Can you review code written in Python, SPSS, Stata, or R?
+
+~~I run my own sanity checks exclusively in R.~~
+In STANDARD and PREMIUM, I will perform a high-level ~~read-only~~ inspection of Python, SPSS, Stata, or R scripts to check model formulas, function calls, and parameter choices.
+I cannot promise to debug, execute, or edit client code.
+
+### Will you try to salvage inaccurate results or adjust claims phrasings?
+
+Yes and no. ~~I follow strict scientific integrity standards.~~
+The technical report will flag innacurate or implausible results, and address exaggerated or unfounded claims and interpretations. 
+Although I will not revise your manuscript for you, I will give you a thorough list of issues I identify that should be adjusted, with recommendations whenever possible.
+
+~~### Do you use AI tools in your own consulting workflow?~~
+
+~~All sanity checks and statistical calculations run locally in deterministic R scripts, never inside an LLM. I may use commercial AI strictly for editorial wording or brainstorming, never on raw data. Written raw-data AI exclusion terms are available on request.~~
 
 ## Requirements
 
@@ -109,7 +133,7 @@ All sanity checks and statistical calculations run locally in deterministic R sc
 (Required/Single choice)
 
 - An AI tool generated the results directly in chat (no script or logs).
-- An AI tool wrote and/or ran code (e.g., Python or R script available).
+- An AI tool wrote and/or ran code (e.g., Python or R script available, or similar).
 - I (or a colleague) ran the analysis in statistical software (e.g., R, SPSS, Stata, SAS).
 - A mix of manual software work and AI assistance.
 
@@ -123,19 +147,19 @@ All sanity checks and statistical calculations run locally in deterministic R sc
 ### What is the main research question, study design, and target journal or committee? (Please copy your study objectives verbatim if available.)
 (Required/Free text)
 
-### What are your primary and secondary outcomes, primary exposure, and key covariates? Please note any repeated measures, clustered data, multiple raters, or complex survey weights.
+### What are your primary and secondary outcomes, primary exposure, and key covariates? Please note any repeated measures, clustered data, or similar.
 (Required/Free text)
 
 ### Please attach the results tables, summary outputs, and (if ordered in PREMIUM or Manuscript Check) your manuscript draft and reviewer comments.
 (Required/Attachment)
 
-### If you ordered STANDARD or PREMIUM, please attach the full analysis scripts (R, Python, SPSS, Stata) and raw console output logs, plus any statistical parameters specified.
+### Here is where you can attach the scripts that generated the analysis you want reviwed, and raw console output logs (Optional).
 (Optional/Attachment)
 
-### Please attach your de-identified raw dataset (Excel/CSV) and data dictionary / codebook if available. Without raw data, minimal R sanity checks cannot be run and the review will rely strictly on supplied scripts and outputs.
+### Here is where you can attach your raw dataset (Excel/CSV) and data dictionary / codebook if available (Optional).
 (Optional/Attachment)
 
-### Acknowledgement: I understand this service evaluates methodological validity and output plausibility (not full model refitting), and that the order is fulfilled even if the honest recommendation is to rebuild the analysis from scratch.
+### Acknowledgement: I understand this service evaluates methodological validity and output plausibility (not a full reanalysis), and that the order is fulfilled even if the honest recommendation is to rebuild the analysis from scratch.
 (Required/Single choice)
 
 - Yes, I understand and agree.
@@ -144,27 +168,32 @@ All sanity checks and statistical calculations run locally in deterministic R sc
 
 ### Applies to all tiers
 
-- Deliverable Track: `CONSULT-ONLY` (delivers a standalone non-SAR Technical Evaluation Report in PDF/DOCX; bypasses `FULL-PIPELINE` Stages 1 to 6 and `00-` to `99-` script scaffolding; verified via lightweight checks in `QC-Checklist-0-Consult-Only.md`).
-- Coding boundary: Minimal R sanity checks only (sample N summation, missingness audit, separation/zero-cell screening, exact binomial or 2x2 plausibility bounds). Full dataset cleaning, regression refitting, and exact CI replication are strictly out of scope.
-- Non-R code boundary: Read-only specification inspection only (model formulas, link functions, clustering/weight parameters, silent complete-case drops). Never execute, debug, or edit Python, SPSS, Stata, SAS, or GraphPad scripts.
-- Pre-order integrity gate: Apply `SAR-INTEGRITY-v1` 5-point screen (N summation, coefficient-variable anchor, scale-population fit, p-value plausibility, design-data congruency). Route suspected fabricated/synthetic datasets or clients demanding preservation of false software claims directly to `@SAR-DROP`.
-- Follow-on conversion rule: Any fresh R re-analysis ships as a **separate `FULL-PIPELINE` order** under `Uni` or `Multi` (preserving the Mandatory Order Requirements Gate in `#270`). Returning-client bundle discount guideline: 30% to 40% baseline margin (up to 50% in exceptional cases based on client behavior, never advertised as an automatic flat rate).
+"Do"s:
+
+- Deliverable Track: `CONSULT-ONLY` (delivers a standalone non-SAR Technical Evaluation Report in PDF/DOCX~~; bypasses `FULL-PIPELINE` Stages 1 to 6 and `00-` to `99-` script scaffolding;~~ verified via lightweight checks in `QC-Checklist-0-Consult-Only.md`).
+- Pre-order integrity gate: ~~Apply `SAR-INTEGRITY-v1` 5-point~~ screen for N summation, coefficient-variable anchor, scale-population fit, p-value plausibility, design-data congruency or similar. ~~Route suspected fabricated/synthetic datasets or clients demanding preservation of false software claims directly to `@SAR-DROP`.~~
+- Follow-on conversion rule: Any fresh R re-analysis ships as a separate `FULL-PIPELINE` order under `Uni` or `Multi` (preserving the Mandatory Order Requirements Gate in `#270`). Returning-client bundle discount guideline: 30% to 40% baseline margin (up to 50% in exceptional cases based on client behavior, never advertised as an automatic flat rate).
 - Silent orders bypassing complexity scoping: Handle via `Complexity Upgrade` custom extra top-up or scoped down-shift before starting work.
+- Includes 60-minute recorded Zoom debrief call at delivery.
 
-### BASIC ($200 / 7d)
+Boundaries ("Don't"s):
 
-- Baseline complexity: Single-level or standard multivariable analysis (equivalent to `Uni` or `Multi BASIC/STANDARD`, excluding complex surveys and repeated/clustered structures unless `Complexity Upgrade` is added); covers 1 primary analysis + baseline/descriptive tables (additional models billed via `Additional Analysis`).
+- Coding boundary: Minimal R sanity checks only (sample N summation, missingness audit, separation/zero-cell screening, exact binomial or 2x2 plausibility bounds). Full dataset cleaning, regression refitting, and exact CI replication are not in scope.
+- Read-only client code boundary: High-level reading of client analysis code, looking for implementation of analysis specification (function calls, model formulas, link functions, clustering/weight parameters, silent complete-case drops). No execution, debug, or edit Python, SPSS, Stata, SAS, or GraphPad scripts.
+
+### BASIC
+
+- Baseline complexity: Single-level or standard multivariable analysis (equivalent to `Uni` or `Multi BASIC/STANDARD`, excluding repeated/clustered structures unless `Complexity Upgrade` is added)~~; covers 1 primary analysis + baseline/descriptive tables (additional models billed via `Additional Analysis`)~~.
 - Artifacts reviewed: Study objectives, design summary, results tables/outputs, and optional raw data + codebook for minimal R sanity checks.
-- Exclusions: No script/code review, no full manuscript draft review, no live debrief call (available via `Live Debrief Call` extra).
+- Exclusions: No script/code review, no full manuscript draft review~~, no live debrief call (available via `Live Debrief Call` extra)~~.
 - Deliverable: Simplified Technical Evaluation Report (Go / Revise / Rebuild verdict + prioritized findings).
 
-### STANDARD ($300 / 10d)
+### STANDARD
 
-- Upgrades BASIC with read-only inspection of supplied scripts (R, Python, SPSS, Stata) and raw console logs, checking specification adequacy and console-to-table parity.
-- Includes 60-minute recorded Zoom debrief call at delivery.
+- Upgrades BASIC with ~~read-only~~ high-level inspection of supplied scripts (R, Python, SPSS, Stata) and raw console logs, checking specification adequacy and console-to-table parity.
 - Exclusions: Full manuscript draft check (available via `Manuscript Check` extra) and Reviewer 2 comment triage.
 
-### PREMIUM ($450 / 14d)
+### PREMIUM
 
 - Upgrades STANDARD with full manuscript draft review (Methods and Results text-vs-table consistency), Reviewer 2 statistical comment triage, and a prioritized variable-dictionary + modeling blueprint bridging to a fresh R rebuild.
 - Includes 60-minute recorded Zoom debrief call at delivery.
@@ -172,6 +201,6 @@ All sanity checks and statistical calculations run locally in deterministic R sc
 
 ### Custom Extras calibration
 
-- `Complexity Upgrade` ($125 / +4d, tunable $100 to $150): Adds `Multi PREMIUM` design structures (LMM/GLMM, GEE, crossed MRMC, longitudinal repeated measures) and complex survey designs (e.g., NEISS, NHANES, BRFSS).
+- `Complexity Upgrade` ($125 / +4d, tunable $100 to $150): Adds `Multi PREMIUM` design structures (LMM/GLMM, GEE, crossed MRMC, longitudinal repeated measures).
 - `Additional Analysis` ($75 / +2d): Per extra distinct analysis/model slot (`#228`).
 - `Manuscript Check` ($125 / +2d): Anchored directly to `Methods` `Project Review` extra.
