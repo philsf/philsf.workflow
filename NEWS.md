@@ -1,3 +1,11 @@
+# philsf.workflow (development version)
+
+- Finalize and deploy 9-skill cross-platform AI framework (`sar-*`), staging script, and Consult-Only checklist #224
+- Purge platform-specific Gemini phrasing and migrate persona/humor rules into skills #251
+- Document Fiverr field rendering constraints and rename reference file to `fiverr-field-specifications.md` #254
+- Add SAP recommendation and post-delivery review window Fiverr chat templates to `sar-acq-fiverr` #252
+- Complete satellite service specs (`eCRF`, `SampleSize`, and deactivated `Tutoring`) and track mapping #230
+
 # philsf.workflow 1.0.0
 
 * Simplify sync routine into a single script #186
