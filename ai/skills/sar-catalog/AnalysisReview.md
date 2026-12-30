@@ -1,6 +1,6 @@
 # Analysis Review Service
 
-Fiverr Category: DATA ANALYTICS CONSULTATION (hardcoded extras: Extra fast delivery, Additional questions, Project review)
+Fiverr Category: DATA ANALYTICS CONSULTATION
 
 ## Title
 
@@ -9,21 +9,18 @@ Fiverr Category: DATA ANALYTICS CONSULTATION (hardcoded extras: Extra fast deliv
 ## Packages
 
 ### BASIC
-- Title: ~~AI~~ Hallucination Detective
-- Description: ~~Design, assumptions, and output tables review. Simplified Technical Report + 60-min call.~~
-- Description: Check plausibility of results against question and study design, on up to 4 models/analyses.
+- Title: Univariate Analysis Review
+- Description: Review up to 4 univariate tests (t-test, chi-square, correlation). Report + 60-min call.
 - $200 / 7d
 
 ### STANDARD
-- Title: Manuscript Output Review
-- Description: ~~Upgrades BASIC: High-level script and log review, Standard Technical Report + 60-min call.~~
-- Description: BASIC + Full manuscript outputs (tables and figures). Verify methods choices and assumptions.
+- Title: Multivariable Analysis Review
+- Description: Review up to 4 multivariable models (linear, logistic, Cox, survey). Report + 60-min call.
 - $300 / 10d
 
 ### PREMIUM
-- Title: Output & Code Review
-- Description: ~~Upgrades STANDARD: Manuscript text-vs-table review, rebuild plan, Full Report + 60-min call.~~
-- Description: STANDARD + Analysis internals. High-level script review and raw statistical output.
+- Title: Complex Study Design Review
+- Description: Review up to 4 complex models (repeated measures, longitudinal, mixed). Report + 60-min call.
 - $450 / 14d
 
 ## Extras
@@ -62,15 +59,11 @@ The mandatory "I will" prefix will be suppressed below, and only the field text 
 The full mandatory descriptors are: "I will [description] for an extra [$] and an additional [N] days."
 
 #### Code Review
-- include the analysis code and artifacts (scripts, raw output, diagnostics) in the review, for a more thorough plausibility evaluation.
+- perform a high-level inspection of your analysis scripts, raw software logs, and pre-existing diagnostic outputs to check specification and console-to-table parity (no code execution or debugging).
 - $50 / +2d
 
-#### Complexity Upgrade
-- evaluate a complex study design (repeated measures, clustered or longitudinal data).
-- $125 / +4d
-
 #### Additional Analysis
-- review one additional statistical analysis or regression model beyond the scope of the base package (per extra ordered).
+- review one additional statistical analysis or regression model beyond the 4 included in the base package (per extra ordered).
 - $75 / +2d
 
 ## Description
@@ -203,6 +196,6 @@ Boundaries ("Don't"s):
 
 ### Custom Extras calibration
 
-- `Project Review` (hardcoded in `DATA ANALYTICS CONSULTATION`, $125 / +2d): Anchored directly to `Methods` `Project Review` extra.
-- `Complexity Upgrade` ($125 / +4d, tunable $100 to $150): Adds `Multi PREMIUM` design structures (LMM/GLMM, GEE, crossed MRMC, longitudinal repeated measures).
-- `Additional Analysis` ($75 / +2d): Per extra distinct analysis/model slot (`#228`).
+- Project Review: Anchored directly to `Methods` `Project Review` extra.
+- Complexity Upgrade: Adds `Multi PREMIUM` design structures (LMM/GLMM, GEE, crossed MRMC, longitudinal repeated measures).
+- Additional Analysis: Per extra distinct analysis/model slot.
