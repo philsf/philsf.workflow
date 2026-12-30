@@ -5,6 +5,7 @@
 - Document Fiverr field rendering constraints and rename reference file to `fiverr-field-specifications.md` #254
 - Add SAP recommendation and post-delivery review window Fiverr chat templates to `sar-acq-fiverr` #252
 - Complete satellite service specs (`eCRF`, `SampleSize`, and deactivated `Tutoring`) and track mapping #230
+- Sync Fiverr quick-response templates and add SKILL.md routing table (sar-acq-fiverr) #272
 
 # philsf.workflow 1.0.0
 
