@@ -17,7 +17,7 @@
 ## Load raw data file
 
 # Mock data: replace these commands with RW data
-source(here("02 scripts", "01_data_mock.R"))
+source(here("02 scripts/01-data_mock.R"))
 data.raw <- data.mock.ads
 
 # data.raw <- read_excel("01 dataset/file.xlsx") %>%

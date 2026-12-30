@@ -207,13 +207,13 @@ effect_plot <- function(model, outcome = "outcome", exposure = "exposure", ...) 
   predicted_values <- ggeffects::ggpredict(model, terms = c(exposure), ...)
 
   # 2. Obtain the outcome label from the model
-  if (class(model) %in% c("lmerModLmerTest", "lmerMod", "glmerMod")) {
-    lab.outcome  <- model %>% augment() %>% pull(outcome ) %>% var_label()
-    lab.exposure <- model %>% augment() %>% pull(exposure) %>% var_label()
-  } else {
+  # if (class(model) %in% c("lmerModLmerTest", "lmerMod", "glmerMod")) {
+  #   lab.outcome  <- model %>% augment() %>% pull(outcome ) %>% var_label()
+  #   lab.exposure <- model %>% augment() %>% pull(exposure) %>% var_label()
+  # } else {
     lab.outcome  <- labelled::var_label(model$model[[outcome]])
     lab.exposure <- labelled::var_label(model$model[[exposure]])
-  }
+  # }
 
   # 3. Create plot with points and errors
   predicted_plot <- predicted_values %>%
@@ -298,7 +298,7 @@ get_diagnostics <- function(model, label) {
   # capture model diagnostics that need to be available for the report
   bind_cols(
     model = label,
-    model %>% r2() %>% as_tibble(),
+    model %>% r2() %>% unclass() %>% as_tibble(),
     # model %>% icc() %>% as_tibble() %>% select(-optional),
     # model %>% check_normality() %>% as_tibble() %>% transmute(p.value=as.numeric(value)),
   )

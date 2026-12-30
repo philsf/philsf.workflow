@@ -78,8 +78,8 @@ model.exploratory.E1.adj <- glm(
 # model.exploratory.E1.adj %>% autoplot()
 
 # capture model diagnostics to expose it to the report
-diag.secondary.E1 <- bind_rows(
-  model.secondary.E1.adj %>% get_diagnostics("Exploratory E1"),
+diag.exploratory.E1 <- bind_rows(
+  model.exploratory.E1.adj %>% get_diagnostics("Exploratory E1"),
 )
 
-diag.secondary.E1
+diag.exploratory.E1
