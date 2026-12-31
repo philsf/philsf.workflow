@@ -49,7 +49,7 @@ Set the price for an additional client's question, if you wish to offer it as an
 Popup explainer: "Project review"
 You will review buyer's project and provide detailed report.
 
-### Custom Extras (max 6)
+### Custom Extras
 
 Note: Fiverr forces all custom extras to start with "I will...".
 The mandatory "I will" prefix will be suppressed below, and only the field text will be shown here.
@@ -80,7 +80,7 @@ Twice the opportunity to ask questions.
 
 *PS: I offer progressive discounts for bundling services so I can assist you with all phases (Study Design, e-CRF setup, and Final Analysis).*
 
-## FAQs (always rendered as a single paragraph; max 10)
+## FAQs
 
 ### Should I chat with you before placing an order?
 

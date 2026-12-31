@@ -69,7 +69,7 @@ This is a more involved process than handling multiple choice questions.
 Popup explainer: "Additional revision"
 Set the price for an additional revision.
 
-### Custom Extras (max 6)
+### Custom Extras
 
 Note: Fiverr forces all custom extras to start with "I will...".
 The mandatory "I will" prefix will be suppressed below, and only the field text will be shown here.
@@ -125,7 +125,7 @@ I'll bring the climbing gear.
 
 *PS: I offer progressive discounts for bundling services so I can assist you with all phases (Study Design, e-CRF setup, and Final Analysis).*
 
-## FAQs (always rendered as a single paragraph; max 10)
+## FAQs
 
 ### Should I chat with you before placing an order?
 

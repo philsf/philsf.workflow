@@ -20,10 +20,8 @@
 - Custom offer description: 1500
 - Chat message: 2500
 
-
 Custom extras: max 6
-FAQs: 10
-
+FAQs: max 10
 
 Verified as of 2026-01-20. Limits may change in the future.
 
