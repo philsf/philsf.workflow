@@ -21,33 +21,76 @@
 - Description: Upgrades STANDARD: Repeated Measures for Longitudinal data and other High-complexity methods.
 - $800 / 30d
 
-## Custom Extras (max 6)
+## Extras
 
-Note: Fiverr forces all custom extras to start with "I will...", except for "Extra Fast Delivery" which is hard coded.
-The mandatory "I will" prefix will be suppressed below, and only the field text will be shown here.
+### Platform Extras
 
-### Extra Fast Delivery ("I will deliver in .. for an extra ..")
+Platform extras have no description field, as all text is hardcoded into the platform.
+
+#### Additional questions ("I will charge [$] for an Additional [N] questions in survey")
+- BASIC: disabled
+- STANDARD: disabled
+- PREMIUM: disabled
+
+Popup explainer: "Additional questions"
+Set the price for additional survey questions that you'll analyze as part of this service Extra.
+
+#### Additional respondents ("I will charge [$] for an Additional [N] respondents")
+- BASIC: disabled
+- STANDARD: disabled
+- PREMIUM: disabled
+
+Popup explainer: "Additional respondents"
+Set the price for analyzing additional respondents if you want to offer more analysis as an Extra.
+
+#### Extra Fast Delivery ("I will deliver in only [N] days, for an extra [$]")
 - BASIC 14d / $200
 - STANDARD 14d / $350
 - PREMIUM 21d / $500
 
-### Extra Factors
+Popup explainer: "Extra fast delivery"
+- Set your price for faster delivery.
+- Extra fast delivery time must be shorter than your basic delivery time.
+
+#### Free text analysis ("for an extra [$]")
+- BASIC: disabled
+- STANDARD: disabled
+- PREMIUM: disabled
+
+Popup explainer: "Free text analysis"
+Use this pricing attribute if you will manually analyze responses given to open-ended, free text questions within the survey.
+This is a more involved process than handling multiple choice questions.
+
+#### Additional revision ("for an extra [$] and additional [N] days")
+- BASIC: disabled
+- STANDARD: disabled
+- PREMIUM: disabled
+
+Popup explainer: "Additional revision"
+Set the price for an additional revision.
+
+### Custom Extras (max 6)
+
+Note: Fiverr forces all custom extras to start with "I will...".
+The mandatory "I will" prefix will be suppressed below, and only the field text will be shown here.
+
+#### Extra Factors
 - add 1 additional factor for a larger model, per extra ordered
 - $25 / 1d
 
-### Extra Figures+Graphs
+#### Extra Figures+Graphs
 - create 1 custom figure beyond standard order plots, per extra ordered
 - $25 / 1d
 
-### Extra Outcome
+#### Extra Outcome
 - develop and analyze one additional full multivariate model.
 - $50 / 4d
 
-### Expand Report
+#### Expand Report
 - upgrade the Simplified Report to a Full Report, see FAQ for more details.
 - $100 / 7d
 
-### Simplified SAP
+#### Simplified SAP
 - develop a Statistical Analysis Plan. See Methods service for more details.
 - $200 / 14d
 

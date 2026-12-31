@@ -20,20 +20,41 @@
 - Description: Consultation Call + Full Statistical Analysis Plan
 - $450 / 21d
 
-## Custom Extras (max 6)
+## Extras
 
-Note: Fiverr forces all custom extras to start with "I will...", except for "Extra Fast Delivery" which is hard coded.
-The mandatory "I will" prefix will be suppressed below, and only the field text will be shown here.
+### Platform Extras
 
-### Extra Fast Delivery ("I will deliver in .. for an extra ..")
+Platform extras have no description field, as all text is hardcoded into the platform.
+
+#### Extra Fast Delivery ("I will deliver in only [N] days, for an extra [$]")
 - BASIC: disabled
 - STANDARD: 7d / $150
 - PREMIUM: 14d / $250
 
-### Project Review
+Popup explainer: "Extra fast delivery"
+- Set your price for faster delivery.
+- Extra fast delivery time must be shorter than your basic delivery time.
+
+#### Additional questions ("I will charge [$] for an Additional [N] questions in survey")
+- BASIC: disabled
+- STANDARD: disabled
+- PREMIUM: disabled
+
+Popup explainer: "Additional question"
+Set the price for an additional client's question, if you wish to offer it as an Extra.
+
+#### Project Review ("for an extra [$] and additional [N] days")
 - $125 / +2d
 
-### Statistical Power
+Popup explainer: "Project review"
+You will review buyer's project and provide detailed report.
+
+### Custom Extras (max 6)
+
+Note: Fiverr forces all custom extras to start with "I will...".
+The mandatory "I will" prefix will be suppressed below, and only the field text will be shown here.
+
+#### Statistical Power
 - develop a power analysis/precision/sample size calculation.
 - $200 / +7d
 
