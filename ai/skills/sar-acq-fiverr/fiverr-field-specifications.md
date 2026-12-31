@@ -40,3 +40,5 @@ Some fields have additional restrictions: FAQs will lump all content into a sing
 Whitespaces used for structure or clarity are visible internally only (e.g., in "Edit field" mode).
 It is presumed that other client-facing fields behave like this as well, like Requirement Questions, but that is not a confirmed fact (needs client view to confirm).
 
+Some fields start with a hardcoded "I will" prefix (specifically: Service Title and Custom Extra Descriptions, except for "Extra Fast Delivery").
+Where a hardcoded "I will" prefix applies, the character limit counts only the user-entered field string and excludes the prefix.
